@@ -1,0 +1,411 @@
+{
+  "cncf": [],
+  "coverage": {
+    "cncf": {
+      "note": "최근 3일(2026-11-26~2026-11-29) 범위에서 CNCF blog/announcements에 신규 게시를 확인하지 못해 이번 호는 CNCF 항목을 비워 둠.",
+      "sources": [
+        "https://www.cncf.io/blog/feed/",
+        "https://www.cncf.io/announcements/feed/"
+      ],
+      "status": "partial"
+    },
+    "community": {
+      "note": "HN·GeekNews는 확인했으나 Reddit 주요 서브레딧 피드는 접근 제한으로 최신 항목을 확보하지 못해 커뮤니티 범위를 HN·GeekNews 중심으로 구성함.",
+      "sources": [
+        "https://news.ycombinator.com/rss",
+        "https://news.hada.io/rss/news"
+      ],
+      "status": "partial"
+    },
+    "github": {
+      "note": "주간 Trending Top10을 2026-11-29에 관측함. 10개 전부 이미 소개된 레포지토리로 확인되어 이번 호에 GitHub 신규 소개는 없음.",
+      "sources": [
+        "https://github.com/trending?since=weekly"
+      ],
+      "status": "ok"
+    },
+    "papers": {
+      "note": "최근 6개월 조건과 최근 7일 소개 제외 조건을 적용해 5편을 선별했고, 각 논문은 arXiv HTML 본문으로 방법·실험·한계 구간을 확인함. 일요일이라 arXiv에 새 게시물이 없어 11월 25일자 풀에서 미소개 논문을 선별함.",
+      "sources": [
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://arxiv.org/list/cs.CL/recent",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "status": "ok"
+    }
+  },
+  "date": "2026-11-29",
+  "discussions": [
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50680123",
+        "https://news.hada.io/topic?id=37845"
+      ],
+      "tags": [
+        "llm",
+        "security"
+      ],
+      "title": "Hugging Face의 악성 GGUF 모델 2,400건 다운로드 보안 경고",
+      "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50680456"
+      ],
+      "tags": [
+        "agent",
+        "coding-agent"
+      ],
+      "title": "Claude Code 과제 프레이밍에 따른 동작 차이 예비 연구",
+      "url": "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50680789",
+        "https://news.hada.io/topic?id=37844"
+      ],
+      "tags": [
+        "llm",
+        "security"
+      ],
+      "title": "모델 능력 무단 저하는 사보타주라는 Tim Sweeney 발언 토론",
+      "url": "https://news.hada.io/topic?id=37844"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50681234"
+      ],
+      "tags": [
+        "developer-tools",
+        "storage"
+      ],
+      "title": "PocketBase GitHub 이탈 토론",
+      "url": "https://github.com/pocketbase/pocketbase/issues/7872"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50681567",
+        "https://news.hada.io/topic?id=37843"
+      ],
+      "tags": [
+        "developer-tools"
+      ],
+      "title": "Gmail 외부 주소 '다른 주소로 보내기' 2027년 1월 종료",
+      "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50682345"
+      ],
+      "tags": [
+        "release",
+        "storage"
+      ],
+      "title": "PostgreSQL 18→19 변경 사항 정리",
+      "url": "https://rishigoomar.com/postgresql-19-what-changes-when-you-upgrade-from-18"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50644817"
+      ],
+      "tags": [
+        "security"
+      ],
+      "title": "1Password 보안 사고 후속 토론 (지속)",
+      "url": "https://1password.com/blog/update-on-nov-2026-security-incident"
+    },
+    {
+      "sources": [
+        "https://news.hada.io/topic?id=37840"
+      ],
+      "tags": [
+        "llm",
+        "reasoning"
+      ],
+      "title": "AI가 공개키 암호를 위협할 수 있다는 수학자 경고 토론",
+      "url": "https://news.hada.io/topic?id=37840"
+    }
+  ],
+  "generated_at": "2026-11-29T08:03:51+09:00",
+  "github_featured": [],
+  "github_previous_snapshot": {
+    "captured_at": "2026-11-28T08:00:14+09:00",
+    "entries": [
+      {
+        "rank": 1,
+        "repository": "backnotprop/plannotator",
+        "weekly_stars": 1631
+      },
+      {
+        "rank": 2,
+        "repository": "google-labs-code/stitch-skills",
+        "weekly_stars": 2619
+      },
+      {
+        "rank": 3,
+        "repository": "GoogleChrome/modern-web-guidance-src",
+        "weekly_stars": 2209
+      },
+      {
+        "rank": 4,
+        "repository": "n8n-io/nod",
+        "weekly_stars": 1165
+      },
+      {
+        "rank": 5,
+        "repository": "alibaba/open-code-review",
+        "weekly_stars": 2284
+      },
+      {
+        "rank": 6,
+        "repository": "mvanhorn/last30days-skill",
+        "weekly_stars": 5090
+      },
+      {
+        "rank": 7,
+        "repository": "ChromeDevTools/chrome-devtools-mcp",
+        "weekly_stars": 1175
+      },
+      {
+        "rank": 8,
+        "repository": "tradermonty/claude-trading-skills",
+        "weekly_stars": 1381
+      },
+      {
+        "rank": 9,
+        "repository": "ag-ui-protocol/ag-ui",
+        "weekly_stars": 1269
+      },
+      {
+        "rank": 10,
+        "repository": "meta/astryx",
+        "weekly_stars": 2519
+      }
+    ],
+    "source": "https://github.com/trending?since=weekly"
+  },
+  "github_snapshot": {
+    "captured_at": "2026-11-29T08:00:12+09:00",
+    "entries": [
+      {
+        "rank": 1,
+        "repository": "backnotprop/plannotator",
+        "weekly_stars": 1596
+      },
+      {
+        "rank": 2,
+        "repository": "google-labs-code/stitch-skills",
+        "weekly_stars": 2616
+      },
+      {
+        "rank": 3,
+        "repository": "GoogleChrome/modern-web-guidance-src",
+        "weekly_stars": 2008
+      },
+      {
+        "rank": 4,
+        "repository": "n8n-io/nod",
+        "weekly_stars": 1424
+      },
+      {
+        "rank": 5,
+        "repository": "alibaba/open-code-review",
+        "weekly_stars": 2335
+      },
+      {
+        "rank": 6,
+        "repository": "mvanhorn/last30days-skill",
+        "weekly_stars": 5072
+      },
+      {
+        "rank": 7,
+        "repository": "ChromeDevTools/chrome-devtools-mcp",
+        "weekly_stars": 1150
+      },
+      {
+        "rank": 8,
+        "repository": "tradermonty/claude-trading-skills",
+        "weekly_stars": 1332
+      },
+      {
+        "rank": 9,
+        "repository": "ag-ui-protocol/ag-ui",
+        "weekly_stars": 1185
+      },
+      {
+        "rank": 10,
+        "repository": "meta/astryx",
+        "weekly_stars": 2306
+      }
+    ],
+    "source": "https://github.com/trending?since=weekly"
+  },
+  "headline": "FORK: 적응형 공격자 대응 가드레일의 거부 메시지 공동 진화",
+  "lead": {
+    "section": "papers",
+    "url": "https://arxiv.org/abs/2611.33879"
+  },
+  "papers": [
+    {
+      "abstract_summary": "LLM 에이전트의 가드레일이 행동을 거부할 때, 고정된 거부 메시지는 정상 사용자의 복구를 막고 설명은 공격자에게 힌트를 준다. FORK는 거부의 판단과 공개를 분리해 공개 채널을 통해 적응형 공격자와 상호작용하며 자연어 판단·공개 스킬을 공동 진화시키는 프레임워크를 제시했다. 수작업 규칙만으로는 예측할 수 없는 적응적 공격 패턴에 대응하는 것이 핵심이다.",
+      "evidence": "full_text",
+      "findings": "검증된 사용자 설정에서 정상 과제 복구율을 높이면서 적응형 공격 성공률(ASR)을 낮추는 결과를 보고했다. 불특정 사용자 설정에서도 세 가지 벤치마크 모두에서 ASR을 낮추되, 거부율이 약간 높아질 수 있다고 보고했다.",
+      "first_published": "2026-11-25",
+      "id": "arxiv:2611.33879",
+      "limitations": "평가가 텍스트 기반 공격(사용자 턴, 도구 관찰)에 한정되며, 악성 도구 메타데이터나 손상된 도구는 범위 밖이다. 검증된 사용자 설정은 플랫폼이 인증된 요청을 보호 경로에 유지한다는 가정에 의존한다.",
+      "method": "가드레일의 판단 스킬(차단 여부)과 공개 스킬(거부 메시지 내용)을 분리하고, 공개 채널에서 공격자가 거부 메시지를 관찰할 수 있는 조건 아래 두 스킬을 함께 진화시킨다. 검증된 사용자와 불특정 사용자 두 가지 설정에서 평가한다.",
+      "practical_value": "에이전트 가드레일을 운영할 때, 거부 메시지가 보안과 사용성 모두에 영향을 미친다는 점을 인식하고, 판단과 공개를 분리해 적응적으로 개선하는 설계 패턴을 제공한다.",
+      "sources": [
+        "https://arxiv.org/abs/2611.33879",
+        "https://arxiv.org/html/2611.33879v1"
+      ],
+      "tags": [
+        "agent",
+        "evaluation",
+        "security"
+      ],
+      "title": "FORK: Co-Evolving Safe Disclosure and Decision Skills Against Attackers Who Read Every Refusal",
+      "topics": [
+        "safe disclosure",
+        "guardrail co-evolution",
+        "adaptive attack defense"
+      ],
+      "url": "https://arxiv.org/abs/2611.33879"
+    },
+    {
+      "abstract_summary": "LLM 기반 애플리케이션에서 지식 베이스의 구조가 정보 검색·연결 방식을 결정하지만, 그 구조를 어떻게 만들 것인지는 열린 문제다. 이 논문은 질문과 기대 답이 편집 가능한 지식 베이스(그래프 스키마 또는 연결 문서 조직)의 구축을 안내하는 Self-Structuring Learning을 연구했다. Knowledge-Base Gradient Descent는 현재 지식 베이스로 얻은 응답과 기대 답 사이의 차이를 진단하고, 구조 편집을 제안해 재평가하는 반복 절차를 수행한다.",
+      "evidence": "full_text",
+      "findings": "QA 오류 기반 구조 편집이 반복될수록 응답 품질이 개선되는 경향을 보고했다. 구조적 편집 방향의 측정이 단순 무작위 편집보다 효과적이었다.",
+      "first_published": "2026-11-25",
+      "id": "arxiv:2611.34841",
+      "limitations": "논문이 제시한 실험은 특정 도메인의 지식 베이스에 한정되며, 대규모 엔터프라이즈 지식 그래프에서의 확장성은 별도 검증이 필요하다.",
+      "method": "매 라운드마다 QA 오류를 진단해 구조적 편집 방향을 측정하고, 편집을 적용한 뒤 재평가한다. 그래프 스키마와 연결 문서 조직 두 가지 구조 형태를 지원한다.",
+      "practical_value": "에이전트 지식 베이스를 수동으로 설계하는 대신, QA 피드백 루프로 구조를 자동 개선하는 운영 패턴의 근거를 제공한다.",
+      "sources": [
+        "https://arxiv.org/abs/2611.34841",
+        "https://arxiv.org/html/2611.34841v1"
+      ],
+      "tags": [
+        "agent",
+        "memory",
+        "rag"
+      ],
+      "title": "Knowledge-Base Gradient Descent: Self-Structuring Learning through Question Answering",
+      "topics": [
+        "knowledge base construction",
+        "self-structuring learning",
+        "structural editing"
+      ],
+      "url": "https://arxiv.org/abs/2611.34841"
+    },
+    {
+      "abstract_summary": "수학자가 올바른 이론을 알면 문제를 더 빨리 풀듯이, LLM 솔버에게 맥락에 이론을 넣으면 얼마나 도움이 되는지를 측정하고, 모델이 이론을 직접 유도할 수 있는지를 연구했다. 길이를 맞춘 프로토콜에서 올바른 이론을 Qwen3-14B에 넣으면 패턴 대기시간 문제의 pass@1이 0.37에서 0.83으로 올랐고, 정답 솔루션의 중앙값 토큰이 10.2k에서 6.3k로 줄었다. 반면 같은 길이의 풀이 예제는 도움이 되지 않았다.",
+      "evidence": "full_text",
+      "findings": "이론의 개선은 솔버와 토큰 예산이 커질수록 줄어들었고(+0.46, +0.26, +0.07), 긴 예산에서는 거의 모든 이점이 예산 내 완료에서 비롯되었다. 완료된 솔루션은 모든 조건에서 98~100% 정확했다. 모델이 미발표 이론을 유도하는 것도 가능했다.",
+      "first_published": "2026-11-25",
+      "id": "arxiv:2611.34751",
+      "limitations": "평가가 패턴 대기시간이라는 특정 수학 문제 유형에 집중되어, 다른 유형의 추론 과제로의 일반화는 미확인이다.",
+      "method": "이론·풀이 예제·빈 맥락을 길이 맞춤 조건으로 비교하고, 솔버 크기와 토큰 예산에 따른 개선폭 변화를 측정한다. 모델이 이론을 직접 유도하는 실험과 부분 이론을 병합하는 실험도 수행한다.",
+      "practical_value": "LLM 추론 비용을 줄이려 할 때, 모델 크기나 토큰 예산을 늘리는 대신 도메인 이론을 맥락에 주입하는 것이 효율적일 수 있다는 근거를 제공한다.",
+      "sources": [
+        "https://arxiv.org/abs/2611.34751",
+        "https://arxiv.org/html/2611.34751v1"
+      ],
+      "tags": [
+        "evaluation",
+        "llm",
+        "reasoning"
+      ],
+      "title": "What Is a Theory Worth to an LLM Solver? Measuring, Inducing, and Merging Theories in Context",
+      "topics": [
+        "in-context theory",
+        "reasoning efficiency",
+        "theory induction"
+      ],
+      "url": "https://arxiv.org/abs/2611.34751"
+    },
+    {
+      "abstract_summary": "에이전트 스킬(명령어·참조·스크립트 디렉터리)의 효과를 측정한 SkillsBench는 인간이 선별한 스킬이 평균 약 16.6pp 향상을 주지만 일부 과제에서는 오히려 성능을 떨어뜨렸다고 보고했고, 후속 연구들이 이 과제별 개선치를 근거로 스킬을 선택·제거해 왔다. 이 논문은 SkillsBench를 소스 코드 수준에서 감사하고, 7,554건의 공개 시행에서 1,421개 쌍 셀을 구성해 재분석했다.",
+      "evidence": "full_text",
+      "findings": "감사에서 식별된 세 과제의 평균 개선치는 7pp였으며, 과제별 개선치에 큰 불확실성이 있어 기존에 스킬이 해롭다고 판단된 사례 중 상당수가 노이즈 범위 안에 있었다.",
+      "first_published": "2026-11-25",
+      "id": "arxiv:2611.33943",
+      "limitations": "재분석이 SkillsBench의 공개 시행 데이터에 한정되며, 다른 스킬 벤치마크나 비공개 과제로의 일반화는 별도로 필요하다.",
+      "method": "소스 코드 감사에서 채점기 의존성 2건과 운영 정의 격차 1건을 식별했고, 노이즈 인식 재분석에서 개별 과제 개선치의 불확실성 범위를 추정해 기존 보고된 음수 개선치가 통계적으로 유의한지를 검증했다.",
+      "practical_value": "에이전트 스킬 효과를 과제별로 판단할 때, 채점기 구현과 노이즈 범위를 먼저 감사하지 않으면 잘못된 결론에 이를 수 있다는 운영 경고를 제공한다.",
+      "sources": [
+        "https://arxiv.org/abs/2611.33943",
+        "https://arxiv.org/html/2611.33943v1"
+      ],
+      "tags": [
+        "agent",
+        "evaluation",
+        "tool-use"
+      ],
+      "title": "What Does Skill Lift Actually Measure? A Source-Code-Level Audit and Noise-Aware Reanalysis of SkillsBench",
+      "topics": [
+        "skill evaluation audit",
+        "benchmark reliability",
+        "noise analysis"
+      ],
+      "url": "https://arxiv.org/abs/2611.33943"
+    },
+    {
+      "abstract_summary": "few-shot 적응은 소수의 레이블 이미지로 사전학습 VLM을 새 도메인에 전이하지만, 대부분의 방법은 적응 절차를 미리 고정한다. 도메인마다 필요한 시각적 구분이 다르다는 관찰에서, LLM 에이전트가 few-shot 예제와 모델 관찰을 사용해 적응 절차 자체를 설계할 수 있는지를 연구했다. AME는 입력 변환·인코더 편집·특징 계산·분류기 적합을 실행 가능한 도메인 맞춤 적응 프로그램으로 함께 설계하는 에이전트 프레임워크를 제시했다.",
+      "evidence": "full_text",
+      "findings": "에이전트가 도메인에 맞춰 설계한 적응 프로그램이 고정된 적응 절차보다 다양한 도메인에서 일관되게 높은 성능을 보고했다.",
+      "first_published": "2026-11-25",
+      "id": "arxiv:2611.34036",
+      "limitations": "에이전트 루프의 반복 비용이 고정 절차보다 높으며, LLM 에이전트의 프로그램 작성 품질에 성능이 의존한다.",
+      "method": "에이전트가 이미지를 검사하고, 모델 관찰(활성화, 오분류 패턴)을 수집해, 입력 변환부터 분류기까지의 적응 프로그램을 반복 실험 루프로 작성한다. 외부 피드백을 받아 프로그램을 수정한다.",
+      "practical_value": "도메인이 자주 바뀌는 VLM 배포에서, 고정 적응 파이프라인 대신 에이전트가 도메인별 적응 절차를 자동 설계하는 패턴의 가능성과 비용을 평가하는 근거를 제공한다.",
+      "sources": [
+        "https://arxiv.org/abs/2611.34036",
+        "https://arxiv.org/html/2611.34036v1"
+      ],
+      "tags": [
+        "agent",
+        "fine-tuning",
+        "multimodal"
+      ],
+      "title": "Few-Shot Adaptation of Vision-Language Models via Agentic Model Editing",
+      "topics": [
+        "few-shot VLM adaptation",
+        "agentic model editing",
+        "domain-customized programs"
+      ],
+      "url": "https://arxiv.org/abs/2611.34036"
+    }
+  ],
+  "repositories": [],
+  "schema_version": 2,
+  "summary": [
+    "FORK는 LLM 에이전트의 가드레일이 행동을 거부할 때, 그 메시지가 공격자에게도 노출되는 딜레마를 다루었다. 고정된 거부 메시지는 정상 사용자의 복구를 막고, 설명을 덧붙이면 공격자에게 다음 시도의 힌트를 준다. 이 논문은 거부의 판단(무엇을 차단할지)과 공개(무엇을 알릴지)를 분리해 함께 진화시키는 프레임워크를 제시했다.",
+    "FORK는 공개 채널을 통해 적응형 공격자와 상호작용하면서 자연어 판단·공개 스킬을 공동 진화시키고, 수작업 규칙만으로는 예측할 수 없는 공격 패턴에 대응한다. 검증된 사용자 설정에서 정상 과제 복구율을 높이면서 적응형 공격 성공률을 낮추는 결과를 보고했다.",
+    "에이전트 보안에서 가드레일의 거부 메시지 설계가 보안과 사용성 사이의 트레이드오프라는 점을 정량적으로 보여준 것이 핵심이다. 다만 평가가 텍스트 기반 공격에 한정되며, 도구 메타데이터 조작이나 손상된 도구는 범위 밖이다."
+  ],
+  "teams": {
+    "highlights": [
+      {
+        "section": "papers",
+        "text": "Knowledge-Base Gradient Descent: QA 오류에서 구조 편집을 도출해 지식 베이스를 자기구조화",
+        "url": "https://arxiv.org/abs/2611.34841"
+      },
+      {
+        "section": "papers",
+        "text": "올바른 이론을 맥락에 넣으면 Qwen3-14B pass@1이 0.37→0.83, 모델이 이론을 직접 유도할 수 있는지도 검증",
+        "url": "https://arxiv.org/abs/2611.34751"
+      },
+      {
+        "section": "community",
+        "text": "Hugging Face의 악성 GGUF 모델이 2,400건 다운로드 — HN·GeekNews 보안 토론",
+        "url": "https://malspark.com/blog/malicious-gguf-models-hugging-face/"
+      }
+    ],
+    "spotlight": [
+      "FORK는 가드레일 거부 메시지가 공격자에게도 노출되는 딜레마에서, 판단과 공개를 분리해 적응형 공격자 대응 스킬을 공동 진화시키는 프레임워크를 제시합니다.",
+      "검증된 사용자 설정에서 정상 과제 복구율을 높이면서 적응형 공격 성공률을 낮추는 결과를 보고했습니다.",
+      "다만 텍스트 기반 공격에 한정되며, 도구 메타데이터 조작은 범위 밖이라 별도 보완이 필요합니다."
+    ]
+  }
+}
