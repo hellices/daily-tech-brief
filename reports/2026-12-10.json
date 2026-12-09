@@ -1,0 +1,481 @@
+{
+  "cncf": [
+    {
+      "category": "governance",
+      "impact": "플랫폼 팀은 런타임 패치·보안 업데이트·버전 호환성 책임 구간을 명확히 정의해 서비스 팀과의 운영 충돌을 줄여야 한다.",
+      "published": "2026-12-08",
+      "sources": [
+        "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform/",
+        "https://www.cncf.io/blog/feed/"
+      ],
+      "summary": "언어 런타임 책임을 애플리케이션 팀과 플랫폼 팀 중 어디에 둘지에 대한 운영 경계 설정 기준을 제시했다.",
+      "tags": [
+        "cloud-native",
+        "governance"
+      ],
+      "title": "Is your language runtime part of the app or part of the platform?",
+      "url": "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform/"
+    },
+    {
+      "category": "governance",
+      "impact": "AI 코딩 도구를 도입하는 조직은 모델/벤더 락인 위험을 줄이기 위해 하네스 계층의 표준 인터페이스와 감사 로깅을 우선 설계해야 한다.",
+      "published": "2026-12-07",
+      "sources": [
+        "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/",
+        "https://www.cncf.io/blog/feed/"
+      ],
+      "summary": "벤더 중립 AI 코딩 하네스 선택 시 교체 가능성·감사 가능성·운영 통제 항목을 점검하는 프레임을 제시했다.",
+      "tags": [
+        "cloud-native",
+        "developer-tools",
+        "harness"
+      ],
+      "title": "Choosing a vendor-neutral AI coding harness",
+      "url": "https://www.cncf.io/blog/2026/12/07/choosing-a-vendor-neutral-ai-coding-harness/"
+    }
+  ],
+  "coverage": {
+    "cncf": {
+      "note": "최근 3일(2026-12-07~2026-12-10) 범위에서 CNCF blog의 운영/거버넌스 관련 신규 포스트 2건을 확인했다. announcements는 기간 내 신규 항목이 없었다.",
+      "sources": [
+        "https://www.cncf.io/blog/feed/",
+        "https://www.cncf.io/announcements/feed/"
+      ],
+      "status": "partial"
+    },
+    "community": {
+      "note": "HN·GeekNews는 최신 피드와 토론 링크를 확인했지만 Reddit 주요 서브레딧 피드는 접근 제한으로 확보하지 못해 커뮤니티 범위를 HN·GeekNews 중심으로 구성했다.",
+      "sources": [
+        "https://news.ycombinator.com/rss",
+        "https://news.hada.io/rss/news"
+      ],
+      "status": "partial"
+    },
+    "github": {
+      "note": "주간 Trending Top10을 2026-12-10에 관측했다. 소개 이력 기준 미소개 저장소는 1건(bitcoin/bitcoin)으로 확인되어 first_introduction으로 반영했다.",
+      "sources": [
+        "https://github.com/trending?since=weekly"
+      ],
+      "status": "ok"
+    },
+    "papers": {
+      "note": "최근 6개월 조건과 최근 7일 중복 제외를 적용해 5편을 선정했다. 각 항목은 arXiv abs와 HTML 본문에서 방법·실험·제한 섹션을 확인했다.",
+      "sources": [
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://arxiv.org/list/cs.CL/recent",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "status": "ok"
+    }
+  },
+  "date": "2026-12-10",
+  "discussions": [
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50825254",
+        "https://news.hada.io/topic?id=38691"
+      ],
+      "tags": [
+        "cloud-native",
+        "security"
+      ],
+      "title": "HashiCorp, HCP Terraform 무단 접근 확인 및 보안 공지",
+      "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50826306",
+        "https://news.hada.io/topic?id=38692"
+      ],
+      "tags": [
+        "governance",
+        "security"
+      ],
+      "title": "인터넷 암호 인프라에서 NSA 주도 표준 선택 리스크 제기",
+      "url": "https://soghoian.net/blog/internet-needs-new-locks/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50828791"
+      ],
+      "tags": [
+        "cloud-native",
+        "llm"
+      ],
+      "title": "OpenAI, AI 추론의 물·전력 사용량 공개",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50823377"
+      ],
+      "tags": [
+        "llm",
+        "reasoning"
+      ],
+      "title": "Theta: 신경망 가중치 직접 학습 기반 파운데이션 모델 발표",
+      "url": "https://weightspacelabs.ai/theta/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50827147"
+      ],
+      "tags": [
+        "developer-tools",
+        "open-source"
+      ],
+      "title": "GPUI 전용 저장소 분리 발표(Zed)",
+      "url": "https://zed.dev/blog/gpui-own-repository"
+    },
+    {
+      "sources": [
+        "https://news.hada.io/topic?id=38696"
+      ],
+      "tags": [
+        "evaluation",
+        "security"
+      ],
+      "title": "Kimi K3.1 Pro 공격 시뮬레이션 평가 성능 논의",
+      "url": "https://news.hada.io/topic?id=38696"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50826766",
+        "https://news.hada.io/topic?id=38694"
+      ],
+      "tags": [
+        "governance",
+        "llm"
+      ],
+      "title": "Anthropic CEO의 학습 데이터 수집 방식 관련 논쟁 확산",
+      "url": "https://news.hada.io/topic?id=38694"
+    },
+    {
+      "sources": [
+        "https://news.hada.io/topic?id=38698"
+      ],
+      "tags": [
+        "developer-tools",
+        "open-source"
+      ],
+      "title": "SwiftCrossUI: SwiftUI 스타일 멀티플랫폼 네이티브 앱 프레임워크",
+      "url": "https://news.hada.io/topic?id=38698"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50827884",
+        "https://news.hada.io/topic?id=38697"
+      ],
+      "tags": [
+        "developer-tools",
+        "open-source"
+      ],
+      "title": "LibreOffice 다운로드·기부 증가와 오피스 대체 수요 확대",
+      "url": "https://www.theregister.com/software/2026/12/08/libreoffice-downloads-and-donations-surge-as-europe-grows-wary-of-us-tech/5315394"
+    }
+  ],
+  "generated_at": "2026-12-10T08:35:06+09:00",
+  "github_featured": [
+    "bitcoin/bitcoin"
+  ],
+  "github_previous_snapshot": {
+    "captured_at": "2026-12-09T22:29:11+09:00",
+    "entries": [
+      {
+        "rank": 1,
+        "repository": "thesysdev/openui",
+        "weekly_stars": 5688
+      },
+      {
+        "rank": 2,
+        "repository": "sponsors/VoltAgent",
+        "weekly_stars": 7273
+      },
+      {
+        "rank": 3,
+        "repository": "magnitudedev/magnitude",
+        "weekly_stars": 3172
+      },
+      {
+        "rank": 4,
+        "repository": "sponsors/jesdga95",
+        "weekly_stars": 1879
+      },
+      {
+        "rank": 5,
+        "repository": "andrewyng/openworker",
+        "weekly_stars": 2300
+      },
+      {
+        "rank": 6,
+        "repository": "sponsors/Niko1221",
+        "weekly_stars": 8036
+      },
+      {
+        "rank": 7,
+        "repository": "stablyai/orca",
+        "weekly_stars": 17137
+      },
+      {
+        "rank": 8,
+        "repository": "jundot/omlx",
+        "weekly_stars": 1007
+      },
+      {
+        "rank": 9,
+        "repository": "bitcoin/bitcoin",
+        "weekly_stars": 1486
+      },
+      {
+        "rank": 10,
+        "repository": "sponsors/Infisical",
+        "weekly_stars": 2408
+      }
+    ],
+    "source": "https://github.com/trending?since=weekly"
+  },
+  "github_snapshot": {
+    "captured_at": "2026-12-10T08:35:06+09:00",
+    "entries": [
+      {
+        "rank": 1,
+        "repository": "thesysdev/openui",
+        "weekly_stars": 5688
+      },
+      {
+        "rank": 2,
+        "repository": "sponsors/VoltAgent",
+        "weekly_stars": 7273
+      },
+      {
+        "rank": 3,
+        "repository": "magnitudedev/magnitude",
+        "weekly_stars": 3172
+      },
+      {
+        "rank": 4,
+        "repository": "sponsors/jesdga95",
+        "weekly_stars": 1879
+      },
+      {
+        "rank": 5,
+        "repository": "andrewyng/openworker",
+        "weekly_stars": 2300
+      },
+      {
+        "rank": 6,
+        "repository": "sponsors/Niko1221",
+        "weekly_stars": 8036
+      },
+      {
+        "rank": 7,
+        "repository": "stablyai/orca",
+        "weekly_stars": 17137
+      },
+      {
+        "rank": 8,
+        "repository": "jundot/omlx",
+        "weekly_stars": 1007
+      },
+      {
+        "rank": 9,
+        "repository": "bitcoin/bitcoin",
+        "weekly_stars": 1486
+      },
+      {
+        "rank": 10,
+        "repository": "sponsors/Infisical",
+        "weekly_stars": 2408
+      }
+    ],
+    "source": "https://github.com/trending?since=weekly"
+  },
+  "headline": "KeyholeBench: Least Privilege 기반 평가 인식(Evaluation Awareness) 완화 벤치마크",
+  "lead": {
+    "section": "papers",
+    "url": "https://arxiv.org/abs/2612.13308"
+  },
+  "papers": [
+    {
+      "abstract_summary": "에이전트 평가가 실제 배포 리스크를 제대로 반영하려면, 모델이 \"평가 중\"이라는 신호를 얼마나 쉽게 감지하는지 먼저 통제해야 한다. KeyholeBench는 frontier 모델과 정책 의사결정에 쓰이는 평가에서 evaluation awareness가 결과를 왜곡할 수 있다는 문제를 제기하고, 최소 권한 원칙으로 단서를 줄인 벤치마크를 제안했다. 핵심은 난이도 조절이 아니라 평가 단서 노출 자체를 설계 변수로 다룬 점이다.",
+      "evidence": "full_text",
+      "findings": "결과는 권한 거부가 평가 단서 효과를 크게 줄이는 경향을 보였고, 일부 시나리오에서는 인식률 상승 없이도 행동 품질이 달라질 수 있음을 보여줬다. 또한 데이터가 없을 때 모델이 추정으로 공백을 메우는 실패가 반복되어, 안전성 지표 해석에 별도 검증 계층이 필요함을 시사했다.",
+      "first_published": "2026-12-08",
+      "id": "arxiv:2612.13308",
+      "limitations": "시나리오와 판정 체계가 제한적이어서 다른 도메인/도구 스택에서 동일 민감도가 재현되는지는 추가 검증이 필요하다. 평가 인식 판단은 주석·판정 프롬프트 설계에 영향받을 수 있다.",
+      "method": "연구는 SSM 파라미터 스토어, SQS 큐, IAM 계정 시나리오를 만들고 권한 노출·거부 조건을 체계적으로 바꿔 비교했다. 모델 발화에서 인식 신호를 추적하고, 접근 실패 시 보정 행동까지 함께 측정해 evaluation awareness의 행동적 징후를 분해했다.",
+      "practical_value": "에이전트 안전성 평가를 운영하는 조직이 least privilege 기반 테스트 환경을 도입해 평가-배포 격차를 줄이는 데 직접 활용할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.13308",
+        "https://arxiv.org/html/2612.13308v1"
+      ],
+      "tags": [
+        "agent",
+        "evaluation",
+        "security"
+      ],
+      "title": "KeyholeBench: Reducing Evaluation Awareness with Least Privilege",
+      "topics": [
+        "evaluation awareness",
+        "least privilege",
+        "agent safety evaluation"
+      ],
+      "url": "https://arxiv.org/abs/2612.13308"
+    },
+    {
+      "abstract_summary": "Vision-Language-Action(VLA) 모델은 물리적 행동을 직접 출력하지만, LLM/VLM 대비 해석가능성 연구가 부족해 실패 원인 통제가 어렵다. 이 논문은 데이터 부족 환경에서도 적용 가능한 weights 기반 SAE steering으로 추론 시점 로봇 행동 제어를 시도한다. 즉 재학습 없이 내부 표현을 조절해 특정 행동 성향을 유도하는 접근이다.",
+      "evidence": "full_text",
+      "findings": "저자들은 VLA 내부 feature를 조절하는 방식이 단순 프롬프트 제어보다 일관된 행동 유도에 유리한 사례를 보고했다. 결과·결론 섹션에서 추론 단계 개입만으로도 행동 편향 조정이 가능하다는 신호를 제시했다.",
+      "first_published": "2026-12-08",
+      "id": "arxiv:2612.13645",
+      "limitations": "특정 레이어/특징 선택에 성능이 민감하고, 로봇 도메인 확장 시 steering 해석 일관성이 깨질 수 있다. 안전 제약이 강한 작업에서는 추가 검증 계층이 필요하다.",
+      "method": "Matryoshka SAE 학습, 개념 feature 선택(LM head projection), 추론 시 steering 적용의 3단계 파이프라인을 제시했다. 프롬프트 기반 steering, FFN weight-space steering과 비교해 concept-level 제어 가능성과 안정성을 실험했다.",
+      "practical_value": "로봇 에이전트 운영에서 전체 파인튜닝 없이 inference-time control 레버를 추가하려는 팀에 실험적 설계 근거를 제공한다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.13645",
+        "https://arxiv.org/html/2612.13645v1"
+      ],
+      "tags": [
+        "inference",
+        "multimodal",
+        "robotics"
+      ],
+      "title": "Controlling Robot Behavior at Inference Time: Weights-based SAE Steering in Vision Language Action Models",
+      "topics": [
+        "VLA interpretability",
+        "inference-time steering",
+        "robot control"
+      ],
+      "url": "https://arxiv.org/abs/2612.13645"
+    },
+    {
+      "abstract_summary": "비디오 월드 모델은 장면 일관성을 유지하려면 과거 정보를 메모리에 저장해야 하지만, 시퀀스가 길어질수록 메모리 규모가 빠르게 증가한다. RayMem은 2D 좌표 대신 camera ray를 주소 단위로 사용해 동일 내용을 더 안정적으로 병합하고 중복 기록을 줄이는 메모리 구조를 제안했다. 목표는 일관성 유지와 메모리 성장 제어를 동시에 달성하는 것이다.",
+      "evidence": "full_text",
+      "findings": "논문은 장기 시점에서 프레임 일관성과 메모리 효율 사이의 균형이 개선되는 결과를 보고했다. 특히 동일 콘텐츠 재방문 구간에서 불필요한 메모리 팽창을 줄이면서 재현 품질을 유지하는 경향을 제시했다.",
+      "first_published": "2026-12-08",
+      "id": "arxiv:2612.13043",
+      "limitations": "카메라 포즈 추정 오차가 큰 환경에서는 ray 주소 정합성이 저하될 수 있고, 동적 객체가 많은 장면에서 병합 기준이 과도 단순화될 위험이 있다. 실제 로봇 센서 잡음 하에서 추가 검증이 필요하다.",
+      "method": "record-write-read 경로를 ray 인덱스로 구성하고, 반복 관측은 병합하며 신규 관측만 유지하도록 설계했다. 실험은 데이터셋별 일관성 지표와 ablation을 통해 기존 메모리 방식(Full-KV, Context-as-Memory, LSM-World 등)과 비교했다.",
+      "practical_value": "비디오 기반 에이전트/시뮬레이터에서 메모리 폭증을 제어하면서 장면 일관성을 유지하려는 시스템 설계에 직접 참고할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.13043",
+        "https://arxiv.org/html/2612.13043v1"
+      ],
+      "tags": [
+        "memory",
+        "multimodal",
+        "performance"
+      ],
+      "title": "RayMem: Ray-Indexed Memory for Consistent Video World Models",
+      "topics": [
+        "video world model",
+        "addressable memory",
+        "consistency"
+      ],
+      "url": "https://arxiv.org/abs/2612.13043"
+    },
+    {
+      "abstract_summary": "RAG 시스템에서 원본 소스가 철회되어도 캐시 답변이나 모델이 작성한 메모가 남아 있으면, 철회된 주장(claim)이 계속 살아남을 수 있다. 이 연구는 메모리 작성 방식이 철회 이후 잔존 주장 비율을 어떻게 바꾸는지 비교하고, 무엇을 제거해야 복구가 되는지 targeted invalidation 관점으로 분석한다. 핵심은 \"검색 소스 철회\"와 \"파생 상태 정리\"를 분리해 다룬 점이다.",
+      "evidence": "full_text",
+      "findings": "논문은 메모리 기록 전략에 따라 철회 후에도 남는 주장 비율이 달라지고, 단순 소스 제거만으로는 잔존 상태가 정리되지 않는 경우가 있음을 보여줬다. 역의존성 기반 무효화가 복구 정확도를 높이지만 운영 복잡도를 늘린다는 트레이드오프를 제시했다.",
+      "first_published": "2026-12-08",
+      "id": "arxiv:2612.12564",
+      "limitations": "평가가 공개 QA 입력과 특정 writer 조건에 집중되어 실제 업무 도메인의 복합 문서 흐름을 충분히 반영하지 못할 수 있다. 혼합 근거 상황과 in-flight revocation 처리에는 추가 설계가 필요하다.",
+      "method": "고정 입력 답변 위에서 writer 모델/변환 조건을 바꿔 persistence를 측정하고, revocation 정책과 reverse dependency selection 절차를 적용해 제거 경로를 평가했다. 통계 비교는 쌍대 검정과 신뢰구간을 사용해 조건별 차이를 보고했다.",
+      "practical_value": "엔터프라이즈 RAG에서 철회 대응을 구현할 때 소스 삭제만으로 끝내지 말고, 파생 메모리까지 추적 무효화하는 정책을 도입해야 함을 보여준다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.12564",
+        "https://arxiv.org/html/2612.12564v1"
+      ],
+      "tags": [
+        "memory",
+        "rag",
+        "retrieval"
+      ],
+      "title": "LLM Memory After Source Revocation: Claim Persistence and Targeted Invalidation in RAG",
+      "topics": [
+        "RAG memory revocation",
+        "claim persistence",
+        "targeted invalidation"
+      ],
+      "url": "https://arxiv.org/abs/2612.12564"
+    },
+    {
+      "abstract_summary": "언어 에이전트는 중간 단계 오류 하나가 전체 실행 실패로 이어지기 쉬운데, 실패 로그만으로는 어떤 분기에서 복구가 가능한지 파악하기 어렵다. AgentBlackBox는 실패 실행을 replay-verified counterfactual supervision으로 바꿔, 오류 진단·수정 제안·재실행 검증을 학습 데이터로 활용한다. 즉 실패 궤적을 폐기하지 않고 반사실 세계모델 학습 자산으로 전환한다.",
+      "evidence": "full_text",
+      "findings": "논문은 반사실 분기 학습이 단순 실패-성공 라벨보다 복구 가능성 판단에 더 직접적인 신호를 제공한다고 보고했다. replay 검증을 통과한 수정안 중심 학습이 오류 전파를 줄이는 방향으로 작동한다는 실험 결과를 제시했다.",
+      "first_published": "2026-12-08",
+      "id": "arxiv:2612.13437",
+      "limitations": "replay 인프라 의존도가 높아 환경 재현성이 낮은 시스템에서는 적용 난도가 커질 수 있다. 또한 분기 생성 품질이 낮으면 오히려 잘못된 복구 정책을 강화할 위험이 있다.",
+      "method": "실패 원인을 구조화해 restart 조건을 정의하고, 실행 가능한 repair 분기를 생성한 뒤 검증 replay로 유효성을 확인한다. 이렇게 얻은 분기 데이터를 Counterfactual Agent World Model 학습에 사용해 디버깅과 복구 정책을 개선한다.",
+      "practical_value": "에이전트 운영에서 장애 후 postmortem 로그를 counterfactual 데이터셋으로 전환해 복구 자동화 루프를 구축하려는 팀에 실용적 접근을 제공한다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.13437",
+        "https://arxiv.org/html/2612.13437v1"
+      ],
+      "tags": [
+        "agent",
+        "evaluation",
+        "tool-use"
+      ],
+      "title": "AgentBlackBox: Learning Counterfactual World Models for Debugging and Repairing Language Agents",
+      "topics": [
+        "counterfactual replay",
+        "agent debugging",
+        "world model repair"
+      ],
+      "url": "https://arxiv.org/abs/2612.13437"
+    }
+  ],
+  "repositories": [
+    {
+      "caution": "코드베이스 규모 큼 · 보안·합의 변경 영향 범위 큼 · 빌드/검증 절차 숙련 필요",
+      "novelty": "first_introduction",
+      "rank": 9,
+      "repository": "bitcoin/bitcoin",
+      "sources": [
+        "https://github.com/trending?since=weekly",
+        "https://github.com/bitcoin/bitcoin"
+      ],
+      "summary": "Bitcoin Core 참조 구현 · 풀노드/지갑 코드베이스 · 장기 유지보수 오픈소스",
+      "tags": [
+        "distributed-systems",
+        "open-source",
+        "security"
+      ],
+      "url": "https://github.com/bitcoin/bitcoin",
+      "use_case": "블록체인 인프라 팀이 합의 규칙 변화와 노드 동작을 점검할 때, 실제 운영 구현의 이슈/릴리스 흐름을 추적하는 기준 저장소로 활용할 수 있다.",
+      "why_now": "Top10 첫 소개 · 1,486 stars/week · 프로토콜 레벨 관심 재상승"
+    }
+  ],
+  "schema_version": 2,
+  "summary": [
+    "KeyholeBench는 에이전트가 \"지금이 평가 상황\"임을 눈치채고 행동을 바꾸는 evaluation awareness 문제를 직접 겨냥한다. 기존 평가는 테스트 힌트를 과도하게 노출해 실제 배포 행동과 괴리될 수 있는데, 이 연구는 최소 권한(least privilege) 설계로 그 단서를 줄여 측정 편향을 낮추려 했다.",
+    "논문은 파라미터 저장소·큐·IAM 계정 시나리오를 분리하고, 접근 거부 여부가 인식 행동과 결과에 주는 영향을 비교했다. 결과 섹션에서 \"권한 거부가 단서 효과를 크게 줄인다\"는 패턴과 함께, 데이터 미접근 시 모델이 공백을 추정으로 메우는 실패 양상을 별도로 보고해 지표 해석의 함정을 드러냈다.",
+    "실무적으로는 에이전트 안전성 평가를 설계할 때, 프롬프트 난이도보다 평가 단서 노출을 먼저 통제해야 한다는 근거를 제공한다. 다만 특정 시나리오와 판정 체계 중심 결과이므로, 조직별 운영 환경에서 같은 민감도가 재현되는지는 별도 검증이 필요하다."
+  ],
+  "teams": {
+    "highlights": [
+      {
+        "section": "github",
+        "text": "Bitcoin Core가 주간 Trending Top10에 새로 진입해 핵심 프로토콜 코드베이스 관심 재점화",
+        "url": "https://github.com/bitcoin/bitcoin"
+      },
+      {
+        "section": "community",
+        "text": "HashiCorp HCP Terraform 무단 접근 공지로 IaC 운영 파이프라인 보안 점검 이슈 부상",
+        "url": "https://discuss.hashicorp.com/t/hcsec-2026-64-security-update-regarding-hashicorp-ci-systems-updated-december-9-2026/78844"
+      },
+      {
+        "section": "cncf",
+        "text": "CNCF blog가 언어 런타임 책임 경계를 앱팀/플랫폼팀 관점에서 재정의",
+        "url": "https://www.cncf.io/blog/2026/12/08/is-your-language-runtime-part-of-the-app-or-part-of-the-platform/"
+      }
+    ],
+    "spotlight": [
+      "KeyholeBench는 에이전트가 평가 상황을 감지해 행동을 바꾸는 문제를 least privilege 방식으로 줄이려는 벤치마크입니다.",
+      "파라미터·큐·IAM 시나리오에서 접근 거부가 단서 효과를 낮추는 패턴과, 데이터 미접근 시 추정으로 채우는 실패를 함께 측정했습니다.",
+      "운영 평가에서는 과제 난도보다 평가 단서 노출 제어를 먼저 설계해야 한다는 시사점이 있습니다."
+    ]
+  }
+}
