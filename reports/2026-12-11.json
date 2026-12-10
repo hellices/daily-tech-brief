@@ -1,0 +1,475 @@
+{
+  "cncf": [
+    {
+      "category": "kubernetes",
+      "impact": "Kubernetes 플랫폼 팀은 실클러스터 비용 없이 스케일/스케줄링 테스트를 반복할 수 있는 사전 검증 루프로 KWOK 적용을 검토할 수 있다.",
+      "published": "2026-12-10",
+      "sources": [
+        "https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how/",
+        "https://www.cncf.io/blog/feed/"
+      ],
+      "summary": "KWOK를 대규모 테스트/검증 환경에서 활용하는 실제 운영 패턴과 도입 사례를 정리했다.",
+      "tags": [
+        "cloud-native",
+        "kubernetes",
+        "performance"
+      ],
+      "title": "More than fake nodes: Who uses KWOK and how",
+      "url": "https://www.cncf.io/blog/2026/12/10/more-than-fake-nodes-who-uses-kwok-and-how/"
+    },
+    {
+      "category": "networking",
+      "impact": "멀티클러스터 서비스 메시 운영팀은 인증서 교체 중단 리스크를 줄이기 위해 신뢰 앵커 분산·순환 절차를 표준화해야 한다.",
+      "published": "2026-12-10",
+      "sources": [
+        "https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation/",
+        "https://www.cncf.io/blog/feed/"
+      ],
+      "summary": "Linkerd 멀티클러스터 신뢰 앵커와 인증서 순환을 단순화하는 federated anchors 운영 패턴을 소개했다.",
+      "tags": [
+        "cloud-native",
+        "networking",
+        "security"
+      ],
+      "title": "Federated anchors: Simplifying Linkerd multicluster trust and certificate rotation",
+      "url": "https://www.cncf.io/blog/2026/12/10/federated-anchors-simplifying-linkerd-multicluster-trust-and-certificate-rotation/"
+    },
+    {
+      "category": "security",
+      "impact": "관측성 스택 운영 조직은 수집·가공·저장 단계별 무결성 검증과 신뢰 경계 분리를 도입해 telemetry 오염 확산을 차단해야 한다.",
+      "published": "2026-12-09",
+      "sources": [
+        "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/",
+        "https://www.cncf.io/blog/feed/"
+      ],
+      "summary": "관측성 파이프라인에 대한 AI 기반 poisoning 공격 대응을 위해 zero-trust telemetry 아키텍처를 제시했다.",
+      "tags": [
+        "cloud-native",
+        "observability",
+        "security"
+      ],
+      "title": "Zero-Trust Telemetry: Stopping AI-powered poisoning attacks on observability pipelines",
+      "url": "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/"
+    }
+  ],
+  "coverage": {
+    "cncf": {
+      "note": "최근 3일(2026-12-08~2026-12-11) 범위에서 CNCF blog의 보안·네트워킹·플랫폼 운영 관련 신규 3건을 반영했다.",
+      "sources": [
+        "https://www.cncf.io/blog/feed/",
+        "https://www.cncf.io/announcements/feed/"
+      ],
+      "status": "ok"
+    },
+    "community": {
+      "note": "HN·GeekNews는 최신 피드와 토론 링크를 확인했지만 Reddit 주요 서브레딧 피드는 접근 제한으로 확보하지 못해 커뮤니티 범위를 HN·GeekNews 중심으로 구성했다.",
+      "sources": [
+        "https://news.ycombinator.com/rss",
+        "https://news.hada.io/rss/news"
+      ],
+      "status": "partial"
+    },
+    "github": {
+      "note": "주간 Trending Top10을 2026-12-11에 관측했다. 일반 레포지토리는 모두 최근 호에서 이미 소개되었고, 남은 신규 항목은 sponsor 전용 슬롯으로 저장소 문서 기반 검증이 어려워 GitHub 신규 소개를 생략했다.",
+      "sources": [
+        "https://github.com/trending?since=weekly"
+      ],
+      "status": "partial"
+    },
+    "papers": {
+      "note": "최근 6개월 조건과 최근 7일 중복 제외를 적용해 5편을 선정했다. 각 논문은 arXiv abs와 HTML 본문에서 방법·실험·제한 구간을 확인했다.",
+      "sources": [
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://arxiv.org/list/cs.CL/recent",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "status": "ok"
+    }
+  },
+  "date": "2026-12-11",
+  "discussions": [
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50843712",
+        "https://news.hada.io/topic?id=38768"
+      ],
+      "tags": [
+        "developer-tools",
+        "security"
+      ],
+      "title": "GitLab 전 인스턴스 프롬프트 인젝션 배포 이슈 분석",
+      "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50843120"
+      ],
+      "tags": [
+        "llm",
+        "observability"
+      ],
+      "title": "Grafana, Observability 특화 오픈 웨이트 모델 발표",
+      "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50841026",
+        "https://news.hada.io/topic?id=38759"
+      ],
+      "tags": [
+        "llm",
+        "multimodal"
+      ],
+      "title": "Gemini Transcribe 1 공개와 STT 정확도 개선 논의",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50837516"
+      ],
+      "tags": [
+        "multimodal",
+        "open-source"
+      ],
+      "title": "Qwen-SVG 저장소 공개와 생성형 SVG 활용 토론",
+      "url": "https://github.com/QwenLM/Qwen-SVG"
+    },
+    {
+      "sources": [
+        "https://news.hada.io/topic?id=38762"
+      ],
+      "tags": [
+        "developer-tools",
+        "security"
+      ],
+      "title": "orjson 미패치 취약점 경고와 영향 범위 점검",
+      "url": "https://news.hada.io/topic?id=38762"
+    },
+    {
+      "sources": [
+        "https://news.hada.io/topic?id=38757"
+      ],
+      "tags": [
+        "developer-tools",
+        "llm"
+      ],
+      "title": "Anthropic Claude Artifacts Explore 발표 관련 커뮤니티 반응",
+      "url": "https://news.hada.io/topic?id=38757"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50828791"
+      ],
+      "tags": [
+        "cloud-native",
+        "llm"
+      ],
+      "title": "OpenAI AI 인프라 물·전력 사용량 공개 문서 토론",
+      "url": "https://openai.com/index/how-much-water-and-electricity-does-ai-use/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50843521"
+      ],
+      "tags": [
+        "llm",
+        "performance"
+      ],
+      "title": "Attention 구조 재해석 글과 효율 논의 확산",
+      "url": "https://nickalexander.org/attention-really-is-all-you-need.html"
+    },
+    {
+      "sources": [
+        "https://news.hada.io/topic?id=38758"
+      ],
+      "tags": [
+        "agent",
+        "security"
+      ],
+      "title": "WebDecoy AI 크롤러 탐지 통계 공유",
+      "url": "https://news.hada.io/topic?id=38758"
+    }
+  ],
+  "generated_at": "2026-12-11T08:04:06+09:00",
+  "github_featured": [],
+  "github_previous_snapshot": {
+    "captured_at": "2026-12-10T08:35:06+09:00",
+    "entries": [
+      {
+        "rank": 1,
+        "repository": "thesysdev/openui",
+        "weekly_stars": 5688
+      },
+      {
+        "rank": 2,
+        "repository": "sponsors/VoltAgent",
+        "weekly_stars": 7273
+      },
+      {
+        "rank": 3,
+        "repository": "magnitudedev/magnitude",
+        "weekly_stars": 3172
+      },
+      {
+        "rank": 4,
+        "repository": "sponsors/jesdga95",
+        "weekly_stars": 1879
+      },
+      {
+        "rank": 5,
+        "repository": "andrewyng/openworker",
+        "weekly_stars": 2300
+      },
+      {
+        "rank": 6,
+        "repository": "sponsors/Niko1221",
+        "weekly_stars": 8036
+      },
+      {
+        "rank": 7,
+        "repository": "stablyai/orca",
+        "weekly_stars": 17137
+      },
+      {
+        "rank": 8,
+        "repository": "jundot/omlx",
+        "weekly_stars": 1007
+      },
+      {
+        "rank": 9,
+        "repository": "bitcoin/bitcoin",
+        "weekly_stars": 1486
+      },
+      {
+        "rank": 10,
+        "repository": "sponsors/Infisical",
+        "weekly_stars": 2408
+      }
+    ],
+    "source": "https://github.com/trending?since=weekly"
+  },
+  "github_snapshot": {
+    "captured_at": "2026-12-11T08:04:06+09:00",
+    "entries": [
+      {
+        "rank": 1,
+        "repository": "thesysdev/openui",
+        "weekly_stars": 6157
+      },
+      {
+        "rank": 2,
+        "repository": "magnitudedev/magnitude",
+        "weekly_stars": 4609
+      },
+      {
+        "rank": 3,
+        "repository": "sponsors/jesdga95",
+        "weekly_stars": 2308
+      },
+      {
+        "rank": 4,
+        "repository": "andrewyng/openworker",
+        "weekly_stars": 2660
+      },
+      {
+        "rank": 5,
+        "repository": "sponsors/VoltAgent",
+        "weekly_stars": 7360
+      },
+      {
+        "rank": 6,
+        "repository": "sponsors/Niko1221",
+        "weekly_stars": 8593
+      },
+      {
+        "rank": 7,
+        "repository": "bitcoin/bitcoin",
+        "weekly_stars": 1541
+      },
+      {
+        "rank": 8,
+        "repository": "stablyai/orca",
+        "weekly_stars": 17969
+      },
+      {
+        "rank": 9,
+        "repository": "jundot/omlx",
+        "weekly_stars": 1097
+      },
+      {
+        "rank": 10,
+        "repository": "sponsors/Infisical",
+        "weekly_stars": 2562
+      }
+    ],
+    "source": "https://github.com/trending?since=weekly"
+  },
+  "headline": "CATCH: Long-Horizon Agent의 Trajectory Context Handling을 반사실로 분해 평가",
+  "lead": {
+    "section": "papers",
+    "url": "https://arxiv.org/abs/2612.15367"
+  },
+  "papers": [
+    {
+      "abstract_summary": "장기 과제 에이전트는 질의가 주어지기 전에 어떤 상태를 보존할지 결정해야 하지만, 기존 평가는 질의를 조기에 노출하거나 최종 성과만 평가해 실패 원인을 분리하기 어려웠다. CATCH는 access-aware 조건에서 trajectory context handling을 반사실 실험으로 점검해, 컨텍스트 관리 정책이 실제로 어떤 실패를 줄였는지 단계별로 밝힌다. 핵심은 메모리 품질을 단일 정답률이 아니라 가용성·읽기·행동 전환 관점으로 분해한다는 점이다.",
+      "evidence": "full_text",
+      "findings": "논문은 접근 조건이 바뀌면 컨텍스트 가용성 격차가 커지고, 상태를 복구해도 행동 전환 단계에서 추가 오류가 발생할 수 있음을 보고했다. 즉 메모리 정책 개선만으로는 충분하지 않으며, 읽기와 실행 계층의 병목을 별도로 다뤄야 한다는 결과를 제시했다.",
+      "first_published": "2026-12-09",
+      "id": "arxiv:2612.15367",
+      "limitations": "평가 항목과 visibility 계약은 벤치 설계에 의존하므로, 도메인 특화 워크플로에 그대로 일반화하기는 어렵다. 또한 반사실 비교가 가능한 로그 구조를 갖추지 못한 시스템에서는 적용 난도가 높다.",
+      "method": "벤치마크는 late-bound probe와 접근 조건 변형을 포함해, 동일 과제에서 state 보존 여부와 readout 성능, state-to-action 실행 정확도를 별도로 계측한다. 직접 term overlap 제거 실험과 failure-localization view를 함께 사용해 모델이 표면 단서에 의존하는지 확인한다.",
+      "practical_value": "운영 에이전트 평가를 설계할 때, 컨텍스트 압축·요약 정책을 도입한 뒤에도 readout/행동 전환 계층의 별도 지표를 반드시 유지해야 함을 보여준다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.15367",
+        "https://arxiv.org/html/2612.15367v1"
+      ],
+      "tags": [
+        "agent",
+        "context-engineering",
+        "evaluation"
+      ],
+      "title": "CATCH: Counterfactual Assessment of Trajectory Context Handling for Long-Horizon Agents",
+      "topics": [
+        "long-horizon agent",
+        "context handling",
+        "counterfactual benchmark"
+      ],
+      "url": "https://arxiv.org/abs/2612.15367"
+    },
+    {
+      "abstract_summary": "자연어 힌트는 에이전트 학습을 돕지만, 정책이 바뀌면 같은 힌트가 무용해질 수 있어 정적 프롬프트 자산으로 유지하기 어렵다. EvoHint는 에이전트 정책과 힌트 생성기를 함께 학습해, 현재 시도 결과를 반영한 reflective hint를 지속적으로 진화시키는 프레임워크를 제안한다. 즉 힌트를 고정 규칙이 아니라 학습 가능한 보조 정책으로 취급한다.",
+      "evidence": "full_text",
+      "findings": "실험 섹션에서 EvoHint는 고정 힌트 대비 메인 성능과 안정성에서 개선 경향을 보였고, 구성요소 ablation을 통해 힌트 조건화와 메모리의 기여를 분리 제시했다. 특히 학습 목표가 달라도 힌트 생성기의 호환성이 유지되는 패턴을 보고했다.",
+      "first_published": "2026-12-09",
+      "id": "arxiv:2612.15347",
+      "limitations": "힌트 생성기 자체가 편향되면 잘못된 자기강화 루프가 생길 수 있으며, 메모리 관리 전략이 부적절할 경우 과거 힌트가 오히려 탐색을 제한할 수 있다. 추가 비용(생성기 학습/추론)도 운영 부담이다.",
+      "method": "시스템은 주 정책과 별도 hint generator를 두고, hint-conditioned 재시도 결과 보상을 힌트 생성 업데이트에 반영한다. persistent hint memory와 policy update를 결합해 훈련 중·추론 시점 모두에서 힌트 적합도를 유지하도록 설계했다.",
+      "practical_value": "하네스 운영에서 정적 system prompt 튜닝만 반복하는 대신, 실패 로그 기반 힌트 생성 루프를 분리해 성능을 개선하는 설계 옵션을 제공한다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.15347",
+        "https://arxiv.org/html/2612.15347v1"
+      ],
+      "tags": [
+        "agent",
+        "harness",
+        "tool-use"
+      ],
+      "title": "EvoHint: Evolving Agent Harnesses through a Learnable Hint Generator",
+      "topics": [
+        "hint generator",
+        "agent harness",
+        "joint training"
+      ],
+      "url": "https://arxiv.org/abs/2612.15347"
+    },
+    {
+      "abstract_summary": "엔터프라이즈 에이전트는 도구 호출 정확도만 높아도 실제 업무 실패가 발생할 수 있는데, 핵심 병목은 사람과의 협업 절차에 있다. Cooperation Bench는 동료에게 질문하기, 승인자 대기, 영향 대상 통지 같은 협업 행위를 독립 평가축으로 포함해 기존 tool-centric 벤치의 공백을 보완한다. 따라서 성공 기준이 \"API 호출 성공\"에서 \"조직 협업 완료\"로 이동한다.",
+      "evidence": "full_text",
+      "findings": "논문은 상위 모델들도 가장 흔한 실패가 협업 요청 누락(not asking)이며, 모델별로 실패 유형 분포가 다르다는 점을 보고했다. 즉 도구 숙련도와 협업 역량이 분리된 능력임을 실험적으로 보여준다.",
+      "first_published": "2026-12-09",
+      "id": "arxiv:2612.15271",
+      "limitations": "시뮬레이션 동료와 단일 조직 맥락에 의존하고, 반복 횟수와 판정자 수가 제한되어 현실 조직 다양성을 완전히 반영하진 못한다. 실시간 세션 제약도 결과에 영향을 준다.",
+      "method": "벤치는 업무 시나리오를 도메인별로 구성하고 static check, live run, human ruling을 결합해 결과를 판정한다. 실패 taxonomy를 통해 \"묻지 않음\", \"잘못된 전달\", \"시점 오류\" 등 협업 실패 유형을 분해한다.",
+      "practical_value": "업무 에이전트 검증 시 tool success 외에 협업 단계 KPI를 별도로 두고, 승인/통지 누락을 릴리스 게이트로 관리해야 한다는 기준을 제시한다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.15271",
+        "https://arxiv.org/html/2612.15271v1"
+      ],
+      "tags": [
+        "agent",
+        "developer-tools",
+        "evaluation"
+      ],
+      "title": "Cooperation Bench: Tools Are Easy, People Are Hard",
+      "topics": [
+        "enterprise agent",
+        "collaboration benchmark",
+        "human-in-the-loop"
+      ],
+      "url": "https://arxiv.org/abs/2612.15271"
+    },
+    {
+      "abstract_summary": "멀티턴 GraphRAG에서는 이전 턴 증거가 암묵적으로 소실되거나, 새 질의 요구에 맞춰 그래프 검색이 충분히 적응하지 못해 reasoning 품질이 흔들린다. CompassRAG는 동적 evidence memory와 query-conditioned graph retrieval을 결합해 턴 간 증거 연속성을 유지하는 프레임워크를 제안한다. 목표는 멀티홉 구조를 유지하면서도 턴별 요구 변화에 검색을 재정렬하는 것이다.",
+      "evidence": "full_text",
+      "findings": "논문은 멀티턴 환경에서 기존 GraphRAG 대비 검색-추론 연결 안정성이 개선되는 경향을 보고했다. 특히 턴이 누적될수록 증거 누락이 줄고 응답 일관성이 좋아지는 사례를 제시했다.",
+      "first_published": "2026-12-09",
+      "id": "arxiv:2612.14996",
+      "limitations": "그래프 갱신과 재랭킹 파이프라인 복잡도가 높아 실시간 서비스에서 지연 비용이 증가할 수 있다. 도메인 특화 엔터티 품질이 낮으면 성능 개선 폭이 제한될 가능성도 남는다.",
+      "method": "프레임워크는 evidence memory graph 갱신, query-conditioned propagation, DEG-frontier reranking을 주요 구성요소로 사용한다. 다중 데이터셋 실험에서 main result와 ablation을 분리 보고해 각 단계 기여를 검증했다.",
+      "practical_value": "멀티턴 RAG 서비스를 운영하는 팀이 턴별 검색을 독립 처리하지 않고 evidence memory를 지속 갱신하는 설계를 도입할 근거를 제공한다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.14996",
+        "https://arxiv.org/html/2612.14996v1"
+      ],
+      "tags": [
+        "memory",
+        "rag",
+        "retrieval"
+      ],
+      "title": "CompassRAG: Navigating Multi-Turn GraphRAG with Dynamic Evidence Memory and Retrieval",
+      "topics": [
+        "GraphRAG",
+        "multi-turn retrieval",
+        "dynamic evidence memory"
+      ],
+      "url": "https://arxiv.org/abs/2612.14996"
+    },
+    {
+      "abstract_summary": "장문맥 LLM의 비용 병목은 첫 토큰 생성 전 prefill 단계에서 전체 입력을 모두 처리해야 한다는 점이다. AtFree는 prefill 이전에 evidence selection을 2단계로 수행해, 정보 손실을 최소화하면서 입력 길이를 줄이는 입력측 최적화 방식을 제안한다. 따라서 캐시 pruning 이전에 \"무엇을 넣을지\"를 먼저 최적화한다.",
+      "evidence": "full_text",
+      "findings": "논문은 입력 축소와 성능 유지(또는 개선) 사이의 균형을 제시하며, 특히 장문맥 작업에서 prefill 비용 절감 효과를 보고했다. 구성요소 제거 실험은 2단계 신호가 선택 안정성에 중요한 영향을 준다는 점을 보여준다.",
+      "first_published": "2026-12-09",
+      "id": "arxiv:2612.14279",
+      "limitations": "데이터셋별 evidence 밀도와 분산 정도에 따라 선택기 성능 변동이 크고, 운영점 선택이 잘못되면 중요한 증거 누락이 발생할 수 있다. 모델별 재튜닝 부담도 존재한다.",
+      "method": "1단계는 recall 중심 chunk filtering, 2단계는 set-conditioned span composition으로 구성되며, evidence-derived preference supervision으로 선택기 품질을 학습한다. 다양한 데이터셋·모델에서 효율/성능/ablation을 함께 측정해 구성요소 효과를 검증했다.",
+      "practical_value": "비용 민감한 장문맥 서비스에서 KV 최적화 이전 단계로 입력 선택기를 도입해 prefill 비용을 줄이는 실용 경로를 제시한다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.14279",
+        "https://arxiv.org/html/2612.14279v1"
+      ],
+      "tags": [
+        "inference",
+        "performance",
+        "retrieval"
+      ],
+      "title": "AtFree: Evidence Selection Before Prefill for Long-Context LLM Inference",
+      "topics": [
+        "long-context inference",
+        "evidence selection",
+        "prefill optimization"
+      ],
+      "url": "https://arxiv.org/abs/2612.14279"
+    }
+  ],
+  "repositories": [],
+  "schema_version": 2,
+  "summary": [
+    "CATCH는 장기 과제를 수행하는 에이전트가 어떤 컨텍스트를 보존·복원·실행에 연결하는지를 최종 정답 하나가 아니라 반사실(counterfactual) 관점으로 분해해 측정한다. 기존 평가가 질의를 미리 노출하거나 결과만 점수화해 실패 원인을 구분하기 어려웠던 문제를 정면으로 다룬다.",
+    "논문은 access-aware 벤치마크로 state unavailability, failed readout, incorrect state-to-action execution을 분리하고, Late-bound probe·term overlap 제거·행동 단계 분석을 통해 병목 위치를 확인했다. 즉 \"정보를 저장했는가\"와 \"저장 정보를 올바른 행동으로 전환했는가\"를 서로 다른 실패로 계량화한다.",
+    "실무적으로는 메모리 정책 평가를 정확도 1개 지표로 끝내지 말고, 컨텍스트 가용성·읽기·행동 연결을 단계별로 계측해야 한다는 근거를 제공한다. 다만 특정 벤치 항목과 접근 제약 설정에 기반하므로 실제 운영 로그로 이전할 때는 도메인별 항목 재구성이 필요하다."
+  ],
+  "teams": {
+    "highlights": [
+      {
+        "section": "community",
+        "text": "GitLab 프롬프트 인젝션 배포 사례가 HN·GeekNews에서 동시 확산되며 공급망 보안 경보 강화",
+        "url": "https://blog.dera.page/posts/gitlab-pushes-a-prompt-injection-to-every-instance/"
+      },
+      {
+        "section": "community",
+        "text": "Grafana가 관측성 특화 오픈 웨이트·의사결정 모델을 발표해 Observability+AI 결합 논의 확대",
+        "url": "https://grafana.com/press/2026/12/10/grafana-labs-introduces-specialized-open-weight-and-decision-models/"
+      },
+      {
+        "section": "cncf",
+        "text": "CNCF blog가 observability 파이프라인 poisoning 대응을 위한 Zero-Trust Telemetry 패턴 제시",
+        "url": "https://www.cncf.io/blog/2026/12/09/zero-trust-telemetry-stopping-ai-powered-poisoning-attacks-on-observability-pipelines/"
+      }
+    ],
+    "spotlight": [
+      "CATCH는 장기 과제 에이전트의 컨텍스트 처리 실패를 가용성·읽기·행동 연결 단계로 분해하는 반사실 평가 프레임워크입니다.",
+      "Late-bound probe와 access-aware 설계로 기존 단일 정답 점수에서는 보이지 않던 readout 병목과 state-to-action 변환 실패를 구분했습니다.",
+      "운영 적용 시에는 벤치 항목을 도메인 로그 구조에 맞게 재설계하는 작업이 필요합니다."
+    ]
+  }
+}
