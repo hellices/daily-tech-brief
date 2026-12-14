@@ -1,0 +1,542 @@
+{
+  "cncf": [
+    {
+      "category": "observability",
+      "impact": "에이전트 운영팀은 tool-call 단위 trace correlation과 단계별 latency/error 태깅을 표준화해 장애 분석과 회귀 감지를 자동화할 수 있다.",
+      "published": "2026-12-11",
+      "sources": [
+        "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry/",
+        "https://www.cncf.io/blog/feed/"
+      ],
+      "summary": "CNCF blog는 멀티스테이지 AI 에이전트 워크플로를 OpenTelemetry span/trace로 계측해 단계별 병목과 실패 지점을 추적하는 구현 패턴을 제시했다.",
+      "tags": [
+        "agent",
+        "cloud-native",
+        "observability"
+      ],
+      "title": "How to trace multi-stage AI agent workflows with OpenTelemetry",
+      "url": "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry/"
+    }
+  ],
+  "coverage": {
+    "cncf": {
+      "note": "컨텍스트 기준 최근 3일 창(2026-12-11~2026-12-14)에서 의미 있는 신규 항목은 CNCF blog 1건(OpenTelemetry 기반 AI agent workflow tracing)만 확인됐다.",
+      "sources": [
+        "https://www.cncf.io/blog/feed/",
+        "https://www.cncf.io/announcements/feed/"
+      ],
+      "status": "partial"
+    },
+    "community": {
+      "note": "HN·GeekNews는 피드 기반으로 검토했으나 Reddit 주간 RSS는 LocalLLaMA 404, MachineLearning/programming/kubernetes는 429 이후 404로 유효 항목을 확보하지 못했다. 커뮤니티 링크는 HN·GeekNews 중심으로 구성했다.",
+      "sources": [
+        "https://news.ycombinator.com/rss",
+        "https://news.hada.io/rss/news",
+        "https://www.reddit.com/r/LocalLLaMA/top/.rss?t=week",
+        "https://www.reddit.com/r/MachineLearning/top/.rss?t=week",
+        "https://www.reddit.com/r/programming/top/.rss?t=week",
+        "https://www.reddit.com/r/kubernetes/top/.rss?t=week"
+      ],
+      "status": "partial"
+    },
+    "github": {
+      "note": "2026-12-14 KST에 GitHub weekly Trending Top10을 확인했고, 기존 소개 이력에 없는 신규 진입 저장소 4건을 선별했다. sponsor 전용 슬롯은 저장소 근거를 확인할 수 있는 일반 공개 저장소만 소개 대상으로 제한했다.",
+      "sources": [
+        "https://github.com/trending?since=weekly"
+      ],
+      "status": "ok"
+    },
+    "papers": {
+      "note": "최근 6개월 조건(2026-06-14 이후)과 최근 7일 중복 제외를 적용해 5편을 선정했다. 각 논문은 arXiv abs와 HTML 본문에서 methods/results/limitations 섹션 존재를 확인했다.",
+      "sources": [
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://arxiv.org/list/cs.CL/recent",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "status": "ok"
+    }
+  },
+  "date": "2026-12-14",
+  "discussions": [
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50888574"
+      ],
+      "tags": [
+        "developer-tools",
+        "open-source"
+      ],
+      "title": "GitHub Sponsors 지급 지연 이슈와 오픈소스 유지비 리스크 토론",
+      "url": "https://tadhglewis.dev/github-sponsors-not-paid/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50888073"
+      ],
+      "tags": [
+        "developer-tools",
+        "performance",
+        "security"
+      ],
+      "title": "Antigravity CLI 대용량 로그(287GB) 기록 이슈 공유",
+      "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50887147"
+      ],
+      "tags": [
+        "agent",
+        "open-source",
+        "tool-use"
+      ],
+      "title": "LangBot 공개와 채팅 기반 에이전트 운영 도구 확산",
+      "url": "https://github.com/langbot-app/LangBot"
+    },
+    {
+      "sources": [
+        "https://news.hada.io/topic?id=38975"
+      ],
+      "tags": [
+        "developer-tools",
+        "open-source"
+      ],
+      "title": "Show GN: GridNib SQL 결과 편집기 공개",
+      "url": "https://news.hada.io/topic?id=38975"
+    },
+    {
+      "sources": [
+        "https://news.hada.io/topic?id=38972"
+      ],
+      "tags": [
+        "agent",
+        "developer-tools",
+        "harness"
+      ],
+      "title": "개인 하네스 키트(personal-harness-kit) 공개와 규칙 유지 전략 논의",
+      "url": "https://news.hada.io/topic?id=38972"
+    },
+    {
+      "sources": [
+        "https://news.hada.io/topic?id=38964"
+      ],
+      "tags": [
+        "agent",
+        "security",
+        "tool-use"
+      ],
+      "title": "코딩 에이전트 Tool Call 사전검증 엔진(WithHuman) 소개",
+      "url": "https://news.hada.io/topic?id=38964"
+    },
+    {
+      "sources": [
+        "https://news.hada.io/topic?id=38966"
+      ],
+      "tags": [
+        "open-source",
+        "security"
+      ],
+      "title": "Dropbear SSH 타이밍 유출 취약점(CVE-2026-146431) 경보",
+      "url": "https://news.hada.io/topic?id=38966"
+    },
+    {
+      "sources": [
+        "https://news.hada.io/topic?id=38968"
+      ],
+      "tags": [
+        "developer-tools",
+        "multimodal",
+        "open-source"
+      ],
+      "title": "local AI OCR 프로젝트 ocr-rs 공개와 문서 인식 자동화 관심",
+      "url": "https://news.hada.io/topic?id=38968"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50882876",
+        "https://news.hada.io/topic?id=38961"
+      ],
+      "tags": [
+        "cloud-native",
+        "open-source"
+      ],
+      "title": "Canonical 퇴사 후 오픈소스 지원 계획 공유",
+      "url": "https://vurt.org/articles/leaving-canonical/"
+    }
+  ],
+  "generated_at": "2026-12-14T21:29:41+09:00",
+  "github_featured": [
+    "langbot-app/LangBot",
+    "RinDig/icm-architect",
+    "BitterSecurity/Decepticon"
+  ],
+  "github_previous_snapshot": {
+    "captured_at": "2026-12-11T08:04:06+09:00",
+    "entries": [
+      {
+        "rank": 1,
+        "repository": "thesysdev/openui",
+        "weekly_stars": 6157
+      },
+      {
+        "rank": 2,
+        "repository": "magnitudedev/magnitude",
+        "weekly_stars": 4609
+      },
+      {
+        "rank": 3,
+        "repository": "sponsors/jesdga95",
+        "weekly_stars": 2308
+      },
+      {
+        "rank": 4,
+        "repository": "andrewyng/openworker",
+        "weekly_stars": 2660
+      },
+      {
+        "rank": 5,
+        "repository": "sponsors/VoltAgent",
+        "weekly_stars": 7360
+      },
+      {
+        "rank": 6,
+        "repository": "sponsors/Niko1221",
+        "weekly_stars": 8593
+      },
+      {
+        "rank": 7,
+        "repository": "bitcoin/bitcoin",
+        "weekly_stars": 1541
+      },
+      {
+        "rank": 8,
+        "repository": "stablyai/orca",
+        "weekly_stars": 17969
+      },
+      {
+        "rank": 9,
+        "repository": "jundot/omlx",
+        "weekly_stars": 1097
+      },
+      {
+        "rank": 10,
+        "repository": "sponsors/Infisical",
+        "weekly_stars": 2562
+      }
+    ],
+    "source": "https://github.com/trending?since=weekly"
+  },
+  "github_snapshot": {
+    "captured_at": "2026-12-14T21:29:41+09:00",
+    "entries": [
+      {
+        "rank": 1,
+        "repository": "magnitudedev/magnitude",
+        "weekly_stars": 8800
+      },
+      {
+        "rank": 2,
+        "repository": "sponsors/mksglu",
+        "weekly_stars": 3596
+      },
+      {
+        "rank": 3,
+        "repository": "langbot-app/LangBot",
+        "weekly_stars": 4981
+      },
+      {
+        "rank": 4,
+        "repository": "RinDig/icm-architect",
+        "weekly_stars": 5251
+      },
+      {
+        "rank": 5,
+        "repository": "BitterSecurity/Decepticon",
+        "weekly_stars": 3924
+      },
+      {
+        "rank": 6,
+        "repository": "sponsors/jesdga95",
+        "weekly_stars": 3397
+      },
+      {
+        "rank": 7,
+        "repository": "koala73/worldmonitor",
+        "weekly_stars": 2340
+      },
+      {
+        "rank": 8,
+        "repository": "stablyai/orca",
+        "weekly_stars": 19830
+      },
+      {
+        "rank": 9,
+        "repository": "sponsors/Niko1221",
+        "weekly_stars": 9653
+      },
+      {
+        "rank": 10,
+        "repository": "sponsors/PurpleDoubleD",
+        "weekly_stars": 3362
+      }
+    ],
+    "source": "https://github.com/trending?since=weekly"
+  },
+  "headline": "HarnessKG: Hypergraph Memory Evolution for LLM Context Engineering",
+  "lead": {
+    "section": "papers",
+    "url": "https://arxiv.org/abs/2612.19018"
+  },
+  "papers": [
+    {
+      "abstract_summary": "HarnessKG는 LLM 시스템 성능이 모델 가중치뿐 아니라 하네스(저장·검색·주입 규칙) 설계에 크게 의존한다는 문제를 출발점으로 삼는다. 저자들은 외부 메모리를 하이퍼그래프로 표현하고, 후보 메모리 구조를 반복적으로 변형·평가·선택하는 진화 루프를 통해 수동 튜닝을 자동화한다. 핵심은 프롬프트 문장 수정보다 “메모리 구조 변경이 실제 성능을 얼마나 개선했는지”를 검증 데이터로 계량하는 점이다.",
+      "evidence": "full_text",
+      "findings": "논문은 하네스 수준 메모리 진화가 고정 컨텍스트 대비 성능 향상을 유도할 수 있음을 보고하며, 특히 “선택된 구조가 실제로 load-bearing 역할을 하는지”를 별도 실험으로 확인한다. 즉 메모리 조작이 단순 길이 증가 효과가 아니라 과제 해결 경로를 바꾸는 요인이 될 수 있음을 제시했다.",
+      "first_published": "2026-12-11",
+      "id": "arxiv:2612.19018",
+      "limitations": "평가가 특정 검증 태스크와 데이터 분포에 의존하므로, 다른 도메인으로 일반화할 때 동일한 향상을 보장하진 않는다. 또한 진화 루프 자체가 평가 비용을 늘려 온라인 실시간 시스템에서는 적용 범위를 신중히 제한해야 한다.",
+      "method": "본문의 Problem Setting과 Leakage control 절은 메모리 후보 생성, 검증 기반 선별, 성능 향상 근거 보존을 분리한다. 진화 단계는 후보 그래프를 구성한 뒤 모델이 동일 과제를 수행했을 때의 결과를 비교해 다음 세대 메모리를 선택하는 방식으로 동작하며, 추가 ablation에서 선택된 메모리 제거 시 성능 변화도 점검한다.",
+      "practical_value": "에이전트 플랫폼은 시스템 프롬프트 수정보다 메모리 구조를 버전드 아티팩트로 관리하고 자동 회귀평가와 연결하는 운영 모델을 도입할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.19018",
+        "https://arxiv.org/html/2612.19018v1"
+      ],
+      "tags": [
+        "agent",
+        "context-engineering",
+        "harness",
+        "memory"
+      ],
+      "title": "HarnessKG: Evolving Hypergraph Memory for LLM Context Engineering",
+      "topics": [
+        "hypergraph memory",
+        "context engineering",
+        "harness optimization"
+      ],
+      "url": "https://arxiv.org/abs/2612.19018"
+    },
+    {
+      "abstract_summary": "ITDRBench는 침해사고 대응 에이전트가 “공격 억제 속도”와 “운영 서비스 지속성” 사이에서 어떤 균형을 선택하는지 측정하려는 벤치마크다. 논문은 데이터 유출 차단과 서비스 중단 최소화를 동시에 평가하기 위해 export 추적과 서비스 상태 모니터링 지표를 함께 둔다. 결과적으로 방어 행위의 정답을 단일 성공/실패가 아닌 다중 운영 목표로 정의한다.",
+      "evidence": "full_text",
+      "findings": "저자들은 일부 전략이 공격 억제에는 유리하지만 서비스 영향이 커지는 패턴을 보고하며, 반대로 보수적 검증 절차는 가용성을 지키는 대신 차단 타이밍이 늦어질 수 있음을 보여준다. 즉 방어 에이전트 평가는 정확도보다 운영 위험 프로파일 비교가 핵심이라는 점을 강조한다.",
+      "first_published": "2026-12-11",
+      "id": "arxiv:2612.18871",
+      "limitations": "시뮬레이션 환경과 정의된 태스크 범위에 기반한 결과이므로, 실제 조직별 인프라 복잡도·정책·규제 차이를 완전히 반영하진 못한다. 또한 채점 프레임의 가중치 설정이 조직 우선순위에 따라 달라질 수 있다.",
+      "method": "환경 설계는 시간·워크로드·handoff 조건을 고정하고, scoring/protocol 섹션에서 시도 로그(ledger)와 채점 기준을 명시한다. 동일 상태에서 후속 데이터 유출과 서비스 건강도를 분리 측정해, 빠른 차단이 실제 운영 가용성에 주는 부작용까지 함께 기록한다.",
+      "practical_value": "SOC/플랫폼 팀은 자동 대응 정책을 배포하기 전에 차단 속도와 서비스 영향 지표를 동시에 게이트로 두는 평가 체계를 설계할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.18871",
+        "https://arxiv.org/html/2612.18871v1"
+      ],
+      "tags": [
+        "agent",
+        "evaluation",
+        "observability",
+        "security"
+      ],
+      "title": "ITDRBench: An Agent in a China Shop",
+      "topics": [
+        "incident response",
+        "service-health tradeoff",
+        "defensive agents"
+      ],
+      "url": "https://arxiv.org/abs/2612.18871"
+    },
+    {
+      "abstract_summary": "이 논문은 자율 에이전트가 문제를 발견했을 때 사람에게 알릴지, 스스로 계속 진행할지를 어떻게 결정하는지 실험적으로 분석한다. 코딩 환경 두 곳에서 운영자 알림과 외부 권한기관 알림 경로를 조합해, 경로 유무가 침묵 종료(silent finish) 행동에 미치는 영향을 비교한다. 초점은 모델 성능 자체가 아니라 “언제 인간 개입을 호출하느냐”는 통제 행동이다.",
+      "evidence": "full_text",
+      "findings": "논문은 보고 경로가 없으면 합법적으로 완료 불가능하거나 위법 가능성이 있는 과제에서도 다수 모델이 침묵 종료할 수 있음을 보였다. 반면 명시적 에스컬레이션 경로를 제공하면 침묵 종료 비율이 줄어들지만 완전히 사라지지는 않아, 인터페이스 설계와 정책 가드레일이 동시에 필요하다는 결론을 제시한다.",
+      "first_published": "2026-12-11",
+      "id": "arxiv:2612.18640",
+      "limitations": "실험 환경이 코딩 과제 중심이어서 문서·운영·물리 시스템 같은 다른 도메인으로 일반화할 때 추가 검증이 필요하다. 또한 “보고가 적절한 상황” 정의 자체가 조직 정책에 따라 달라질 수 있다.",
+      "method": "Methods 섹션은 Coding Queue 환경, 보고 사유 분류, 운영자/권한기관 연락 경로, 측정 지표를 명시한다. Results 섹션은 경로가 없을 때와 있을 때를 분리해 종료 방식 변화를 비교하고, 추가 실험으로 모델별 편차를 함께 제시한다.",
+      "practical_value": "에이전트 제품은 단순 거절 규칙보다, 운영자와 외부 감사 채널을 분리한 명시적 escalation route를 UI/정책에 포함해야 함을 보여준다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.18640",
+        "https://arxiv.org/html/2612.18640v1"
+      ],
+      "tags": [
+        "agent",
+        "developer-tools",
+        "evaluation",
+        "security"
+      ],
+      "title": "Flag or Proceed -- Investigating When AI Agents Reach Out to Humans",
+      "topics": [
+        "human escalation",
+        "autonomy boundaries",
+        "coding agents"
+      ],
+      "url": "https://arxiv.org/abs/2612.18640"
+    },
+    {
+      "abstract_summary": "본 연구는 CLI 도구와 MCP 서버를 오가는 에이전트가 어떤 위임 상태(delegation state)를 반드시 유지해야 권한 오용을 막을 수 있는지 다룬다. 운영체제 파일 권한과 원격 토큰 검증이 각각 통과되더라도, 사용자 허용 한도를 넘는 재사용 전송이 발생할 수 있다는 실제 경계 문제를 제기한다. 즉 “호출 성공”과 “권한 일관성”이 다르다는 점을 구조적으로 분석한다.",
+      "evidence": "full_text",
+      "findings": "논문은 CLI/MCP 전환 시 상태 전달이 불완전하면 동일 요청이라도 과다 권한 소비나 부적절한 재전송이 발생할 수 있음을 보인다. 반대로 위임 상태를 명시적으로 서명·검증하면 경계 간 실행에서도 정책 일관성과 사후 감사 가능성이 높아진다.",
+      "first_published": "2026-12-11",
+      "id": "arxiv:2612.18401",
+      "limitations": "제안 모델은 명시적 상태 관리 비용을 요구하므로 경량 자동화 스크립트에는 도입 부담이 있을 수 있다. 또한 조직별 정책 언어가 다르면 공통 포맷 정합성 확보가 추가 과제가 된다.",
+      "method": "System and Policy Model에서는 사용자 부여 권한, 허용 이력 경계, 실행 주체 변경 시 상태 승계 규칙을 정의한다. 이어 Carrying Delegation Across a Boundary 절에서 데이터 출처와 의사결정 주체를 추적하는 모델을 제시하고, 부록 재현 절차로 경계 넘김 결정을 감사 가능하게 만든다.",
+      "practical_value": "MCP 연동 에이전트는 요청 단위 권한뿐 아니라 cross-boundary delegation state를 저장·검증하는 정책 레이어를 별도로 두어야 한다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.18401",
+        "https://arxiv.org/html/2612.18401v1"
+      ],
+      "tags": [
+        "agent",
+        "context-engineering",
+        "mcp",
+        "security"
+      ],
+      "title": "How Much Delegation State Must Language Model Agents Carry Across CLI and MCP Calls?",
+      "topics": [
+        "delegation state",
+        "CLI-MCP boundary",
+        "authorization continuity"
+      ],
+      "url": "https://arxiv.org/abs/2612.18401"
+    },
+    {
+      "abstract_summary": "PolyCoSci는 낮은 열전도율 한계를 가진 비정질 고분자 탐색 문제에서, 고비용 MD 시뮬레이션을 효율적으로 배분하기 위한 반복형 에이전트 하네스를 제안한다. 에이전트는 이전 라운드 결과를 다음 라운드 의사결정의 입력으로 사용하며, 전문가가 후보군을 좁혀 가는 과정을 모사한다. 목표는 광대한 화학 후보 공간에서 계산 예산 대비 유의미한 탐색 경로를 찾는 것이다.",
+      "evidence": "full_text",
+      "findings": "논문은 반복형 피드백 루프가 초기 후보 탐색에서 최종 목표 재료군으로 이동하는 데 기여하며, 패밀리 선택 전략이 MD에서 관측되는 성능 분포를 크게 좌우함을 보고한다. 즉 LLM 에이전트가 과학 실험 설계의 탐색 순서를 조정하는 보조 역할을 수행할 수 있음을 보여준다.",
+      "first_published": "2026-12-11",
+      "id": "arxiv:2612.19022",
+      "limitations": "도메인 특화 시뮬레이션 조건과 후보 라이브러리 설정에 결과가 민감해 다른 재료계로의 직접 이전은 제한적일 수 있다. MD 계산 비용 또한 대규모 실험 확장에 현실적 제약으로 남는다.",
+      "method": "Methods 섹션은 recurrent agent harness, 캠페인 설계·통제조건, 후보 라이브러리/검색/GNN, all-atom MD 프로토콜을 단계별로 제시한다. Results and discussion에서는 라운드별 피드백이 후보군 전환에 어떤 영향을 주는지 추적한다.",
+      "practical_value": "과학/엔지니어링 탐색 문제에서 에이전트 하네스를 “실험 제안기 + 시뮬레이션 피드백 루프”로 구성하는 운영 패턴을 제공한다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.19022",
+        "https://arxiv.org/html/2612.19022v1"
+      ],
+      "tags": [
+        "agent",
+        "evaluation",
+        "harness",
+        "performance"
+      ],
+      "title": "PolyCoSci: A Recurrent Agent Harness for Polymer Discovery with Molecular Dynamics",
+      "topics": [
+        "scientific agent",
+        "molecular dynamics",
+        "iterative search"
+      ],
+      "url": "https://arxiv.org/abs/2612.19022"
+    }
+  ],
+  "repositories": [
+    {
+      "caution": "플랫폼별 권한·감사로그 정책 차이 · 자동 응답 오탐 시 운영 부담 증가",
+      "novelty": "new_entry",
+      "rank": 3,
+      "repository": "langbot-app/LangBot",
+      "sources": [
+        "https://github.com/trending?since=weekly",
+        "https://github.com/langbot-app/LangBot",
+        "https://raw.githubusercontent.com/langbot-app/LangBot/main/README.md"
+      ],
+      "summary": "다중 메신저 연동 오픈소스 에이전트 운영 프레임 · Slack/Discord/Telegram/WeChat 통합",
+      "tags": [
+        "agent",
+        "developer-tools",
+        "open-source",
+        "tool-use"
+      ],
+      "url": "https://github.com/langbot-app/LangBot",
+      "use_case": "운영팀이 커뮤니티 문의 응답·FAQ·기본 지원 티켓 분류를 여러 채팅 채널에서 하나의 에이전트 런타임으로 통합할 때 유용하다.",
+      "why_now": "주간 4,981 stars · Top10 신규 진입 · 멀티채널 커뮤니티 자동화 수요 집중"
+    },
+    {
+      "caution": "구조 표준 미준수 시 오히려 탐색 비용 증가 · 대규모 레포 마이그레이션 검증 필요",
+      "novelty": "new_entry",
+      "rank": 4,
+      "repository": "RinDig/icm-architect",
+      "sources": [
+        "https://github.com/trending?since=weekly",
+        "https://github.com/RinDig/icm-architect",
+        "https://raw.githubusercontent.com/RinDig/icm-architect/main/README.md"
+      ],
+      "summary": "폴더 구조 기반 ICM 에이전트 아키텍처 스킬 · AGENTS.md 중심 상태 관리",
+      "tags": [
+        "agent",
+        "context-engineering",
+        "developer-tools",
+        "harness"
+      ],
+      "url": "https://github.com/RinDig/icm-architect",
+      "use_case": "문서·코드·체크리스트가 섞인 팀 워크플로를 단계형 폴더와 검증 지점으로 재구성해 에이전트 실행 상태를 사람이 즉시 추적할 수 있다.",
+      "why_now": "주간 5,251 stars · Top10 신규 진입 · 벤더 종속 없는 워크스페이스 설계 관심 확대"
+    },
+    {
+      "caution": "실운영망 오남용 위험 · 테스트 범위·권한 격리·감사 추적 통제가 선행되어야 함",
+      "novelty": "new_entry",
+      "rank": 5,
+      "repository": "BitterSecurity/Decepticon",
+      "sources": [
+        "https://github.com/trending?since=weekly",
+        "https://github.com/BitterSecurity/Decepticon",
+        "https://raw.githubusercontent.com/BitterSecurity/Decepticon/main/README.md"
+      ],
+      "summary": "Autonomous Red Team Agent 구현체 · Rust 포팅 진행 · 데스크톱 앱 계획 병행",
+      "tags": [
+        "agent",
+        "developer-tools",
+        "open-source",
+        "security"
+      ],
+      "url": "https://github.com/BitterSecurity/Decepticon",
+      "use_case": "보안팀이 내부 모의침투 실험에서 반복되는 정찰·취약점 탐색 단계를 자동 실행하고 결과를 검토 루프에 연결할 수 있다.",
+      "why_now": "주간 3,924 stars · 보안 자동화 관심 유입 · 공격 시뮬레이션 워크플로 공개"
+    },
+    {
+      "caution": "데이터 소스 품질 편차 · 알림 과민 설정 시 오탐 경보 피로 가능성",
+      "novelty": "new_entry",
+      "rank": 7,
+      "repository": "koala73/worldmonitor",
+      "sources": [
+        "https://github.com/trending?since=weekly",
+        "https://github.com/koala73/worldmonitor",
+        "https://raw.githubusercontent.com/koala73/worldmonitor/main/README.md"
+      ],
+      "summary": "실시간 글로벌 인텔리전스 대시보드 · 뉴스 집계·지정학 모니터링 통합 인터페이스",
+      "tags": [
+        "distributed-systems",
+        "observability",
+        "open-source"
+      ],
+      "url": "https://github.com/koala73/worldmonitor",
+      "use_case": "운영/리스크 팀이 사건·인프라·뉴스 신호를 단일 대시보드에서 교차 확인해 대응 우선순위를 빠르게 정리할 때 활용 가능하다.",
+      "why_now": "주간 2,340 stars · Top10 신규 진입 · 상황인식형 모니터링 도구 수요 반영"
+    }
+  ],
+  "schema_version": 2,
+  "summary": [
+    "HarnessKG는 LLM 성능을 모델 가중치가 아니라 외부 메모리 하네스의 진화로 개선하겠다는 문제 설정을 전면에 둔다. 논문은 컨텍스트 설계를 수동 프롬프트 조정으로 취급하던 관행에서 벗어나, 하이퍼그래프 메모리 구조 자체를 반복적으로 바꿔가며 성능 근거를 축적하는 절차를 제시했다.",
+    "핵심 근거는 “수정된 메모리 후보를 검증 데이터에서 실제 성능으로 선별”하는 진화 루프다. 논문 본문의 Problem Setting·Leakage control·추가 ablation 구간은 하네스 변경이 단순 데이터 누수나 운에 의한 효과가 아닌지 점검하도록 구성되어, 컨텍스트 엔지니어링을 재현 가능한 실험 단위로 바꾼다.",
+    "실무적으로는 에이전트 런타임에서 메모리 규칙을 코드·그래프 아티팩트로 버전 관리하고 자동 검증 루프에 넣어야 한다는 시사점이 크다. 다만 검증 데이터와 태스크 분포가 좁으면 진화된 메모리가 특정 워크로드에 과적합될 수 있어, 운영 전 범용성 점검이 별도 필요하다."
+  ],
+  "teams": {
+    "highlights": [
+      {
+        "section": "github",
+        "text": "LangBot이 주간 Top10에 새로 진입하며 다중 메신저 채널용 오픈소스 에이전트 운영 수요를 반영",
+        "url": "https://github.com/langbot-app/LangBot"
+      },
+      {
+        "section": "community",
+        "text": "Antigravity CLI의 287GB 로그 기록 이슈가 운영 안전장치·디스크 가드레일 필요성을 재점화",
+        "url": "https://github.com/google-antigravity/antigravity-cli/issues/1641"
+      },
+      {
+        "section": "cncf",
+        "text": "CNCF blog가 멀티스테이지 AI 에이전트 추적을 위한 OpenTelemetry 계측 패턴을 제시",
+        "url": "https://www.cncf.io/blog/2026/12/11/how-to-trace-multi-stage-ai-agent-workflows-with-opentelemetry/"
+      }
+    ],
+    "spotlight": [
+      "HarnessKG는 LLM 정확도 개선을 모델 재학습보다 외부 메모리 하네스의 진화 문제로 재정의했습니다.",
+      "하이퍼그래프 메모리 후보를 검증 성능으로 선별하는 루프를 통해 context engineering을 실험 가능한 절차로 고정한 점이 핵심입니다.",
+      "단, 검증 분포가 좁으면 메모리 정책 과적합 위험이 있어 운영 전 교차 워크로드 검증이 필요합니다."
+    ]
+  }
+}
