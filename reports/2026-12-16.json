@@ -1,0 +1,461 @@
+{
+  "cncf": [
+    {
+      "category": "security",
+      "impact": "Argo CD 운영자는 저장소 쓰기 권한과 영향 범위를 확인하고 3.6.7, 3.5.13 또는 3.4.19로 업데이트해야 한다. 즉시 업데이트가 어렵다면 공식 Git 설정 우회책을 검토한다.",
+      "published": "2026-12-15",
+      "sources": [
+        "https://api.github.com/repos/argoproj/argo-cd/security-advisories?per_page=20",
+        "https://github.com/argoproj/argo-cd/releases/tag/v3.6.7"
+      ],
+      "summary": "Git 저장소의 심볼릭 링크를 이용해 repo-server 또는 Source Hydrator의 commit-server에서 명령을 실행할 수 있는 취약점이 공개됐다.",
+      "tags": [
+        "gitops",
+        "kubernetes",
+        "security"
+      ],
+      "title": "Argo CD: 저장소 심볼릭 링크를 통한 명령 실행",
+      "url": "https://github.com/argoproj/argo-cd/security/advisories/GHSA-32j2-vqvw-hj3m"
+    },
+    {
+      "category": "security",
+      "impact": "운영자는 해당 설정의 사용 여부를 확인하고 수정 버전으로 업데이트해야 한다. 공식 권고는 필요하지 않은 경우 Helm 연동을 비활성화하는 우회책도 제시한다.",
+      "published": "2026-12-15",
+      "sources": [
+        "https://api.github.com/repos/argoproj/argo-cd/security-advisories?per_page=20",
+        "https://github.com/argoproj/argo-cd/releases/tag/v3.5.13"
+      ],
+      "summary": "Kustomize의 Helm 연동이 활성화되고 Helm 3을 사용하는 특정 환경에서 권한을 가진 사용자가 repo-server의 매니페스트 생성 중 명령을 실행할 수 있다.",
+      "tags": [
+        "gitops",
+        "kubernetes",
+        "security"
+      ],
+      "title": "Argo CD: Kustomize Helm 연동의 인자 주입 취약점",
+      "url": "https://github.com/argoproj/argo-cd/security/advisories/GHSA-43vj-mr2c-f2gw"
+    }
+  ],
+  "coverage": {
+    "cncf": {
+      "note": "12월 13~16일 CNCF 소식과 주요 프로젝트 릴리스를 살펴보고 Argo CD 보안 권고 2건을 선정했습니다. 추가로 확인된 주요 변경은 충분하지 않았습니다.",
+      "sources": [
+        "https://www.cncf.io/blog/feed/",
+        "https://www.cncf.io/announcements/feed/",
+        "https://api.github.com/repos/argoproj/argo-cd/security-advisories?per_page=20"
+      ],
+      "status": "partial"
+    },
+    "community": {
+      "note": "최근 1~3일의 Hacker News와 GeekNews 피드를 검토했습니다. Reddit의 LocalLLaMA와 MachineLearning 공개 피드 및 페이지에서는 유효한 게시물을 확보하지 못했습니다.",
+      "sources": [
+        "https://news.ycombinator.com/rss",
+        "https://news.hada.io/rss/news",
+        "https://www.reddit.com/r/LocalLLaMA/top/.rss?t=week",
+        "https://www.reddit.com/r/MachineLearning/top/.rss?t=week"
+      ],
+      "status": "partial"
+    },
+    "github": {
+      "note": "12월 16일 주간 Trending 상위 10개 저장소를 관측하고, 기존 소개 이력에 없는 2개를 상세 소개했습니다. 이전 관측의 일부 저장소명은 원본 기록을 대조해 바로잡았습니다. Hindsight는 이미 소개한 저장소의 변경된 조직명으로 재소개하지 않았습니다.",
+      "sources": [
+        "https://github.com/trending?since=weekly"
+      ],
+      "status": "ok"
+    },
+    "papers": {
+      "note": "2026년 6월 16일 이후 최초 공개된 논문 중 최근 7일 소개 이력을 제외하고 본문을 확인한 5편을 선정했습니다.",
+      "sources": [
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://arxiv.org/list/cs.CL/recent",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "status": "ok"
+    }
+  },
+  "date": "2026-12-16",
+  "discussions": [
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50905666",
+        "https://news.hada.io/topic?id=39065"
+      ],
+      "tags": [
+        "developer-tools",
+        "governance",
+        "open-source"
+      ],
+      "title": "LLM 시대의 Go 프로젝트 기여 정책",
+      "url": "https://go.dev/blog/llm-era"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50911482"
+      ],
+      "tags": [
+        "llm",
+        "multimodal"
+      ],
+      "title": "Gemini Decision 2 공개",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50909348",
+        "https://news.hada.io/topic?id=39068"
+      ],
+      "tags": [
+        "open-source",
+        "robotics"
+      ],
+      "title": "OpenPilot 1.0 공개",
+      "url": "https://blog.comma.ai/openpilot1.0/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50906767"
+      ],
+      "tags": [
+        "developer-tools",
+        "performance"
+      ],
+      "title": "Anthropic·OpenAI Go SDK와 바이너리 크기",
+      "url": "https://jo3-l.dev/posts/chonky-sdk/"
+    },
+    {
+      "sources": [
+        "https://news.hada.io/topic?id=39069"
+      ],
+      "tags": [
+        "developer-tools",
+        "open-source"
+      ],
+      "title": "Zig로 작성한 Ruby 구현체 ZRuby",
+      "url": "https://github.com/tenderlove/zruby"
+    }
+  ],
+  "generated_at": "2026-12-16T08:38:19+09:00",
+  "github_featured": [
+    "jesdga95/basalt",
+    "PurpleDoubleD/locally-uncensored"
+  ],
+  "github_previous_snapshot": {
+    "captured_at": "2026-12-14T21:29:41+09:00",
+    "entries": [
+      {
+        "rank": 1,
+        "repository": "magnitudedev/magnitude",
+        "weekly_stars": 8800
+      },
+      {
+        "rank": 2,
+        "repository": "mksglu/context-mode",
+        "weekly_stars": 3596
+      },
+      {
+        "rank": 3,
+        "repository": "langbot-app/LangBot",
+        "weekly_stars": 4981
+      },
+      {
+        "rank": 4,
+        "repository": "RinDig/icm-architect",
+        "weekly_stars": 5251
+      },
+      {
+        "rank": 5,
+        "repository": "BitterSecurity/Decepticon",
+        "weekly_stars": 3924
+      },
+      {
+        "rank": 6,
+        "repository": "jesdga95/basalt",
+        "weekly_stars": 3397
+      },
+      {
+        "rank": 7,
+        "repository": "koala73/worldmonitor",
+        "weekly_stars": 2340
+      },
+      {
+        "rank": 8,
+        "repository": "stablyai/orca",
+        "weekly_stars": 19830
+      },
+      {
+        "rank": 9,
+        "repository": "Niko1221/Strata",
+        "weekly_stars": 9653
+      },
+      {
+        "rank": 10,
+        "repository": "PurpleDoubleD/locally-uncensored",
+        "weekly_stars": 3362
+      }
+    ],
+    "source": "https://github.com/trending?since=weekly"
+  },
+  "github_snapshot": {
+    "captured_at": "2026-12-16T08:33:10+09:00",
+    "entries": [
+      {
+        "rank": 1,
+        "repository": "mksglu/context-mode",
+        "weekly_stars": 4998
+      },
+      {
+        "rank": 2,
+        "repository": "BitterSecurity/Decepticon",
+        "weekly_stars": 4770
+      },
+      {
+        "rank": 3,
+        "repository": "magnitudedev/magnitude",
+        "weekly_stars": 8440
+      },
+      {
+        "rank": 4,
+        "repository": "langbot-app/LangBot",
+        "weekly_stars": 5089
+      },
+      {
+        "rank": 5,
+        "repository": "koala73/worldmonitor",
+        "weekly_stars": 3140
+      },
+      {
+        "rank": 6,
+        "repository": "PurpleDoubleD/locally-uncensored",
+        "weekly_stars": 3737
+      },
+      {
+        "rank": 7,
+        "repository": "RinDig/icm-architect",
+        "weekly_stars": 4326
+      },
+      {
+        "rank": 8,
+        "repository": "stablyai/orca",
+        "weekly_stars": 20076
+      },
+      {
+        "rank": 9,
+        "repository": "jesdga95/basalt",
+        "weekly_stars": 3262
+      },
+      {
+        "rank": 10,
+        "repository": "hindsightai/hindsight",
+        "weekly_stars": 8313
+      }
+    ],
+    "source": "https://github.com/trending?since=weekly"
+  },
+  "headline": "Argo CD: Git 저장소 경계와 Kustomize Helm 렌더링 보안 패치",
+  "lead": {
+    "section": "cncf",
+    "url": "https://github.com/argoproj/argo-cd/security/advisories/GHSA-32j2-vqvw-hj3m"
+  },
+  "papers": [
+    {
+      "abstract_summary": "도구가 많은 환경에서는 사용자 요청과 관련된 도구를 찾아도 실행에 필요한 중간 입력을 얻지 못할 수 있다. 이 논문은 누락된 입력에 초점을 맞춰 다음에 찾을 기능을 결정하는 ToolDerive를 제안한다. 도구 검색을 의미 유사도만의 문제가 아니라 실행 의존성을 해결하는 과정으로 다룬다.",
+      "evidence": "full_text",
+      "findings": "PlanBench-XL의 동일한 60개 과제에서 사전 요구사항을 본 모델이 자유롭게 검색 대상을 정한 경우 5개를 완료했고, 의존성 모델이 대상을 정한 경우에는 34개를 완료했다. 이는 해당 실험 조건에서 각각 8.3%와 56.7%다.",
+      "first_published": "2026-12-14",
+      "id": "arxiv:2612.22756",
+      "limitations": "통제 실험은 출력 유형이 선언된 소매 업무 벤치마크에 집중돼 있으며, 타입이 없는 인터페이스로의 일반화는 검증되지 않았다. 도구 설명 해석에도 추가 모델 호출 비용이 든다.",
+      "method": "ToolDerive는 실행이 막히면 목표에서 거꾸로 추적해 부족한 입력 유형을 찾고, 해당 값을 제공할 도구를 검색한다. 검색된 인터페이스와 실행 결과를 이용해 과제별 의존성 모델을 갱신한다. 저자들은 검색 대상의 선택과 검색 문구 생성을 분리해 각각의 효과를 비교했다.",
+      "practical_value": "MCP나 사내 도구 카탈로그를 설계할 때 도구의 입력·출력과 선행 조건을 명시하고, 검색 품질뿐 아니라 실제 과제 완료율을 함께 측정할 근거를 제공한다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.22756",
+        "https://arxiv.org/html/2612.22756v1"
+      ],
+      "tags": [
+        "agent",
+        "evaluation",
+        "retrieval",
+        "tool-use"
+      ],
+      "title": "Active Tool Discovery and Retrieval for LLM Agents: From Relevance to Execution",
+      "topics": [
+        "tool discovery",
+        "execution dependency",
+        "MCP"
+      ],
+      "url": "https://arxiv.org/abs/2612.22756"
+    },
+    {
+      "abstract_summary": "장시간 작업하는 에이전트는 뒤늦게 필요한 사실을 컨텍스트에서 잃을 수 있다. 저자들은 주 에이전트와 병렬로 기록과 요약을 관리하는 Context Manager와 필요할 때 절차를 불러오는 Skill Router를 제안한다. 원문 기록을 보존하면서 작업에 필요한 근거를 다시 찾게 하는 것이 목표다.",
+      "evidence": "full_text",
+      "findings": "네 벤치마크의 상대 변화율을 동일 가중치로 평균했을 때 기본 하네스 대비 메모리 구성은 11.6%, 스킬 구성은 8.9%, 결합 구성은 11.8% 향상됐다. ArxivMath에서는 결합 구성이 기본 구성과 같은 53개 중 24개를 해결했다.",
+      "first_published": "2026-12-14",
+      "id": "arxiv:2612.22220",
+      "limitations": "구성별 채점 완료 과제 집합이 다를 수 있으며 PRL-Bench에서는 스킬을 미리 지정했다. 평균 추정 비용은 메모리 구성에서 18.7% 증가했고 일부 백그라운드 사용량이 누락돼 실제 증가폭이 더 클 수 있다.",
+      "method": "별도 관리 에이전트가 대화와 도구 결과를 관찰하며 발견 사항과 주장 상태를 기록한다. 오래된 구간은 선택적으로 요약하되 원문을 보관하고 필요한 증거는 그대로 남긴다. 저자들은 DeepSeek-V4.1-Flash 기반의 기본 하네스와 메모리 및 스킬 구성들을 네 가지 장기 과제에서 비교했다.",
+      "practical_value": "장기 작업에서 요약과 원문 보관을 분리하고, 결론의 확실성이 저장된 근거 수준을 넘지 않는지 검사하는 설계에 참고할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.22220",
+        "https://arxiv.org/html/2612.22220v1"
+      ],
+      "tags": [
+        "agent",
+        "context-engineering",
+        "harness",
+        "memory"
+      ],
+      "title": "Endless-Harness: Parallel Context Management and On-Demand Skill Routing for Long-Horizon Agents",
+      "topics": [
+        "context management",
+        "agent memory",
+        "skill routing"
+      ],
+      "url": "https://arxiv.org/abs/2612.22220"
+    },
+    {
+      "abstract_summary": "장문맥 모델 서빙에서는 KV 캐시가 GPU 메모리를 차지하고, 이를 호스트 메모리로 옮기면 전송 대역폭이 병목이 된다. Coda는 일부 캐시로 초안 토큰을 생성한 뒤 전체 캐시로 검증하는 방식을 계층형 캐시와 결합한다. 원래 출력 분포를 유지하면서 전송 비용을 여러 토큰에 나누는 접근이다.",
+      "evidence": "full_text",
+      "findings": "H100 NVL 실험에서 Coda의 최대 토큰 생성 처리량은 기본 vLLM 대비 1.30~2.79배였으며, 비교 대상인 무손실 VeriCache 대비 23~48% 높았다. 실험은 세 모델과 장문 질의응답 및 에이전트 워크로드에 한정된다.",
+      "first_published": "2026-12-14",
+      "id": "arxiv:2612.22688",
+      "limitations": "성능은 컨텍스트 길이와 동시 요청 수에 따라 달랐고, 단일 질의응답 실험은 CPU prefix cache를 미리 채운 조건이었다. 다른 하드웨어나 워크로드에 같은 개선폭을 적용할 수는 없다.",
+      "method": "Coda는 작은 KV 페이지를 큰 세그먼트로 묶어 전송하고, 초안 생성과 검증 요청을 함께 스케줄링한다. 다음 계층의 캐시를 미리 읽는 동안 현재 계층을 계산해 전송 지연도 감춘다. 저자들은 이를 vLLM에 구현하고 H100 NVL과 GH200에서 평가했다.",
+      "practical_value": "장문맥 서빙에서 캐시 압축만 검토하기보다 전송 단위, 요청 스케줄링, 계층별 prefetch를 함께 설계하는 기준을 제공한다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.22688",
+        "https://arxiv.org/html/2612.22688v1"
+      ],
+      "tags": [
+        "inference",
+        "llm",
+        "performance"
+      ],
+      "title": "Coda: Efficient Long-Context LLM Serving via Lossless KV Cache Offloading",
+      "topics": [
+        "KV cache",
+        "speculative decoding",
+        "inference serving"
+      ],
+      "url": "https://arxiv.org/abs/2612.22688"
+    },
+    {
+      "abstract_summary": "개인화 시스템의 메모리는 많은 정보를 보관하는 것보다 이후 작업에 유용한 정보를 남기는 일이 중요하다. 이 논문은 메모리를 의미별 항목으로 구조화하고, 후속 과제의 검증 가능한 보상을 개별 항목에 연결해 메모리 생성기를 학습한다. 덕분에 어떤 정보가 과제에 기여했는지 더 세밀하게 다룰 수 있다.",
+      "evidence": "full_text",
+      "findings": "PersonaMem 평가에서 제안 방법의 전체 정확도는 63.67%, 비교한 DeltaMem-RL은 60.10%였다. 다만 세부 New-Ideas 항목은 각각 10.75%와 34.77%로, 전체 점수의 우위가 모든 하위 과제의 우위를 뜻하지는 않는다.",
+      "first_published": "2026-12-14",
+      "id": "arxiv:2612.21862",
+      "limitations": "학습에는 16개 GPU가 사용됐고, 추천 실험의 보상은 순위 지표에 의존했다. 저자들은 새로운 아이디어 생성처럼 기존 선호의 보존을 넘어서는 과제를 향후 연구 대상으로 남겼다.",
+      "method": "생성기는 선호나 행동 양식처럼 후보 차원을 고르고 필요할 때 새로운 차원을 추가한다. 학습 시 과제 결과, 차원 선택의 적절성, 개별 내용의 기여 신호를 결합한다. 저자들은 추천, 예산 예측, 대화 메모리 데이터셋에서 기존 메모리 생성·관리 방법과 비교했다.",
+      "practical_value": "메모리 평가에서 저장량이나 검색 적중률뿐 아니라 실제 후속 과제의 품질과 하위 과제별 손실을 함께 확인하는 데 도움이 된다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.21862",
+        "https://arxiv.org/html/2612.21862v1"
+      ],
+      "tags": [
+        "agent",
+        "evaluation",
+        "memory"
+      ],
+      "title": "Learning What to Remember: Generative Memory Alignment via Downstream Verifiable Rewards",
+      "topics": [
+        "generative memory",
+        "reward attribution",
+        "personalization"
+      ],
+      "url": "https://arxiv.org/abs/2612.21862"
+    },
+    {
+      "abstract_summary": "KV 캐시를 낮은 비트로 압축하면 장문맥 추론의 메모리를 절약할 수 있지만 답변 품질이 떨어질 수 있다. DEFECT는 쿼리와 키의 상호작용을 고려해 캐시의 각 부분에 서로 다른 정밀도를 배정한다. 양자화 단위와 실제 저장·복원 구조를 함께 설계해 메모리와 품질의 균형을 맞춘다.",
+      "evidence": "full_text",
+      "findings": "논문의 NVIDIA A800 측정에서 기본 2.13비트 구성은 BF16 캐시 대비 측정된 KV 저장량을 7.33배 줄였고, 실행 조건에 따라 종단 간 속도는 최대 1.59배였다. RULER 평균 정확도는 평가한 세 모델에서 BF16보다 2.19~3.63점 낮았다.",
+      "first_published": "2026-12-14",
+      "id": "arxiv:2612.22714",
+      "limitations": "이 방법은 무손실이 아니며 정확도 저하가 존재한다. 속도 수치는 단일 A800과 논문의 배치·시퀀스 설정에서 측정됐으므로 다른 모델이나 GPU에 그대로 일반화할 수 없다.",
+      "method": "저자들은 RoPE가 결합하는 두 좌표를 하나의 단위로 삼아 코드북을 학습하고 쿼리 에너지로 복원 오차에 가중치를 준다. 전체 캐시 예산 아래에서 각 단위의 비트 수를 배정하고, 추론 시 압축된 키를 attention 커널 안에서 복원한다.",
+      "practical_value": "서빙팀이 KV 캐시 메모리 절감률과 정확도 저하를 함께 측정해 손실 압축 도입 여부를 판단할 때 참고할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.22714",
+        "https://arxiv.org/html/2612.22714v1"
+      ],
+      "tags": [
+        "evaluation",
+        "inference",
+        "performance"
+      ],
+      "title": "DEFECT: Query-Calibrated Mixed-Precision KV Cache Compression for Long-Context LLM Serving",
+      "topics": [
+        "KV cache",
+        "quantization",
+        "long-context inference"
+      ],
+      "url": "https://arxiv.org/abs/2612.22714"
+    }
+  ],
+  "repositories": [
+    {
+      "caution": "Blackwell GPU와 CUDA 13 요구 · 모델별 메모리 및 플랫폼 조건 확인",
+      "novelty": "first_introduction",
+      "rank": 9,
+      "repository": "jesdga95/basalt",
+      "sources": [
+        "https://github.com/trending?since=weekly",
+        "https://github.com/jesdga95/basalt"
+      ],
+      "summary": "NVIDIA Blackwell용 로컬 LLM 추론 엔진 · OpenAI 및 Anthropic 호환 API",
+      "tags": [
+        "inference",
+        "open-source",
+        "performance"
+      ],
+      "url": "https://github.com/jesdga95/basalt",
+      "use_case": "Blackwell GPU의 VRAM에 전체 전문가 가중치가 들어가지 않는 모델을 로컬 API로 제공할 때 검토할 수 있다.",
+      "why_now": "주간 3,262 stars · MoE 전문가 가중치의 시스템 RAM 활용"
+    },
+    {
+      "caution": "생성 작업별 GPU 메모리 요구 차이 · Windows 에이전트 샌드박스는 기본 비활성 베타",
+      "novelty": "first_introduction",
+      "rank": 6,
+      "repository": "PurpleDoubleD/locally-uncensored",
+      "sources": [
+        "https://github.com/trending?since=weekly",
+        "https://github.com/PurpleDoubleD/locally-uncensored"
+      ],
+      "summary": "로컬 모델 채팅·이미지 생성·코딩 에이전트 통합 데스크톱 앱",
+      "tags": [
+        "agent",
+        "developer-tools",
+        "inference",
+        "open-source"
+      ],
+      "url": "https://github.com/PurpleDoubleD/locally-uncensored",
+      "use_case": "로컬 모델을 직접 선택해 대화와 코드 작업을 한 화면에서 시험할 수 있다.",
+      "why_now": "주간 3,737 stars · 로컬 모델 관리와 권한 게이트 제공"
+    }
+  ],
+  "schema_version": 2,
+  "summary": [
+    "Argo CD가 저장소 내부 심볼릭 링크를 악용한 명령 실행 취약점 GHSA-32j2-vqvw-hj3m을 공개하고 수정 버전을 배포했다. 영향은 repo-server뿐 아니라 Source Hydrator를 사용하는 경우 commit-server에도 미칠 수 있다.",
+    "공식 권고에 따르면 공격자는 특정 조건에서 저장소에 쓰기 가능한 권한을 이용해 Git 설정이 실행되도록 유도할 수 있다. 권고는 3.6.7, 3.5.13, 3.4.19를 수정 버전으로 명시한다.",
+    "Argo CD 운영자는 사용 버전과 저장소 쓰기 권한을 점검하고 해당 수정 버전으로 업데이트할 필요가 있다. 즉시 업데이트할 수 없다면 공식 권고의 Git 설정 우회책과 Git LFS 설정 유지 조건을 함께 검토해야 한다."
+  ],
+  "teams": {
+    "highlights": [
+      {
+        "section": "cncf",
+        "text": "Kustomize의 Helm 연동에서도 별도 명령 실행 취약점이 공개됐으며 동일 패치 버전에 수정이 포함됐습니다.",
+        "url": "https://github.com/argoproj/argo-cd/security/advisories/GHSA-43vj-mr2c-f2gw"
+      },
+      {
+        "section": "papers",
+        "text": "ToolDerive는 에이전트가 부족한 실행 입력을 기준으로 필요한 도구를 찾는 방식을 평가했습니다.",
+        "url": "https://arxiv.org/abs/2612.22756"
+      },
+      {
+        "section": "github",
+        "text": "Basalt는 NVIDIA Blackwell에서 시스템 RAM을 활용하는 로컬 LLM 추론 엔진입니다.",
+        "url": "https://github.com/jesdga95/basalt"
+      }
+    ],
+    "spotlight": [
+      "Argo CD가 저장소 심볼릭 링크를 통한 명령 실행 취약점을 공개했습니다. 영향 버전과 저장소 권한을 확인하고 3.6.7, 3.5.13, 3.4.19 중 해당 수정 버전으로 업데이트해야 합니다."
+    ]
+  }
+}
