@@ -1,0 +1,496 @@
+{
+  "cncf": [
+    {
+      "category": "release",
+      "impact": "클러스터 운영자는 업그레이드 전 런타임의 Pod 리소스 갱신 지원과 LimitedSwap 동작 변경을 확인해야 한다. GPU 분할은 장치 드라이버가 제공하는 할당 방식에 따라 사용할 수 있다.",
+      "published": "2026-12-16",
+      "sources": [
+        "https://github.com/kubernetes/kubernetes/releases",
+        "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/"
+      ],
+      "summary": "Pod 단위 리소스와 실행 중 크기 조정, DRA 분할 장치가 Stable로 전환됐다. workload-aware scheduling의 토폴로지 지원과 Job 통합은 Beta이며 명시적으로 활성화해야 한다.",
+      "tags": [
+        "kubernetes",
+        "performance",
+        "release"
+      ],
+      "title": "Kubernetes 1.38: Pod 리소스 조정과 DRA 분할 장치 정식 지원",
+      "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/"
+    }
+  ],
+  "coverage": {
+    "cncf": {
+      "note": "12월 14~17일 CNCF 소식과 주요 프로젝트 릴리스를 검토했습니다. 전날 소개한 Argo CD 보안 권고를 제외하고 새로 확인한 주요 변경 1건을 선정했습니다.",
+      "sources": [
+        "https://www.cncf.io/announcements/feed/",
+        "https://www.cncf.io/blog/feed/",
+        "https://github.com/kubernetes/kubernetes/releases"
+      ],
+      "status": "partial"
+    },
+    "community": {
+      "note": "최근 1~3일의 Hacker News와 GeekNews 피드를 검토해 중복 사건을 묶었습니다. Reddit LocalLLaMA와 MachineLearning에서는 공개 게시물을 확보하지 못했습니다.",
+      "sources": [
+        "https://news.ycombinator.com/rss",
+        "https://news.hada.io/rss/news",
+        "https://www.reddit.com/r/LocalLLaMA/top/?t=week",
+        "https://www.reddit.com/r/MachineLearning/top/?t=week"
+      ],
+      "status": "partial"
+    },
+    "github": {
+      "note": "12월 17일 주간 Trending 상위 10개를 관측했습니다. 이전 소개 이력이 없는 저장소 3개 중 개발 실무 관련성이 높은 2개를 핵심 항목으로 선정했습니다.",
+      "sources": [
+        "https://github.com/trending?since=weekly"
+      ],
+      "status": "ok"
+    },
+    "papers": {
+      "note": "2026년 6월 17일 이후 최초 공개되고 최근 7일 소개되지 않은 논문 중 본문을 확인한 5편입니다.",
+      "sources": [
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://arxiv.org/list/cs.CL/recent"
+      ],
+      "status": "ok"
+    }
+  },
+  "date": "2026-12-17",
+  "discussions": [
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50925298",
+        "https://news.hada.io/topic?id=39142"
+      ],
+      "tags": [
+        "llm",
+        "multimodal"
+      ],
+      "title": "Gemini Live 1·Live Duplex 1 실시간 음성 모델",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50923985",
+        "https://news.hada.io/topic?id=39141"
+      ],
+      "tags": [
+        "open-source",
+        "security"
+      ],
+      "title": "Redis 개발 시스템 침해와 패키지 서명 키 교체",
+      "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50920909",
+        "https://news.hada.io/topic?id=39128"
+      ],
+      "tags": [
+        "agent",
+        "developer-tools",
+        "open-source"
+      ],
+      "title": "음성과 텍스트로 PC를 조작하는 오픈소스 에이전트 Opensky",
+      "url": "https://github.com/saadkamal/opensky"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50921547",
+        "https://news.hada.io/topic?id=39125"
+      ],
+      "tags": [
+        "llm",
+        "security"
+      ],
+      "title": "Google의 사이버 방어 모델 Gemini Titanium",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50924548",
+        "https://news.hada.io/topic?id=39140"
+      ],
+      "tags": [
+        "security"
+      ],
+      "title": "iOS 카메라 권한 거부를 우회한 취약점 분석",
+      "url": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50921804",
+        "https://news.hada.io/topic?id=39132"
+      ],
+      "tags": [
+        "agent",
+        "evaluation"
+      ],
+      "title": "AI와 문제 발견: 효과적인 문제 해결에 관한 연구",
+      "url": "https://www.fast.ai/posts/2026-12-09-problem-finding/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50919789",
+        "https://news.hada.io/topic?id=39131"
+      ],
+      "tags": [
+        "developer-tools",
+        "performance"
+      ],
+      "title": "Unix 동적 링커를 C 라이브러리에서 분리하기",
+      "url": "https://arxiv.org/abs/2612.23815"
+    },
+    {
+      "sources": [
+        "https://news.hada.io/topic?id=39137"
+      ],
+      "tags": [
+        "fine-tuning",
+        "llm"
+      ],
+      "title": "LLM 가중치 삭제를 이용한 사후 학습",
+      "url": "https://arxiv.org/abs/2611.10866"
+    }
+  ],
+  "generated_at": "2026-12-17T08:24:43+09:00",
+  "github_featured": [
+    "MiniMax-AI/minimax-code",
+    "KKKKhazix/khazix-skills"
+  ],
+  "github_previous_snapshot": {
+    "captured_at": "2026-12-16T08:33:10+09:00",
+    "entries": [
+      {
+        "rank": 1,
+        "repository": "mksglu/context-mode",
+        "weekly_stars": 4998
+      },
+      {
+        "rank": 2,
+        "repository": "BitterSecurity/Decepticon",
+        "weekly_stars": 4770
+      },
+      {
+        "rank": 3,
+        "repository": "magnitudedev/magnitude",
+        "weekly_stars": 8440
+      },
+      {
+        "rank": 4,
+        "repository": "langbot-app/LangBot",
+        "weekly_stars": 5089
+      },
+      {
+        "rank": 5,
+        "repository": "koala73/worldmonitor",
+        "weekly_stars": 3140
+      },
+      {
+        "rank": 6,
+        "repository": "PurpleDoubleD/locally-uncensored",
+        "weekly_stars": 3737
+      },
+      {
+        "rank": 7,
+        "repository": "RinDig/icm-architect",
+        "weekly_stars": 4326
+      },
+      {
+        "rank": 8,
+        "repository": "stablyai/orca",
+        "weekly_stars": 20076
+      },
+      {
+        "rank": 9,
+        "repository": "jesdga95/basalt",
+        "weekly_stars": 3262
+      },
+      {
+        "rank": 10,
+        "repository": "hindsightai/hindsight",
+        "weekly_stars": 8313
+      }
+    ],
+    "source": "https://github.com/trending?since=weekly"
+  },
+  "github_snapshot": {
+    "captured_at": "2026-12-17T08:20:23+09:00",
+    "entries": [
+      {
+        "rank": 1,
+        "repository": "mksglu/context-mode",
+        "weekly_stars": 5826
+      },
+      {
+        "rank": 2,
+        "repository": "BitterSecurity/Decepticon",
+        "weekly_stars": 5745
+      },
+      {
+        "rank": 3,
+        "repository": "twobirdsfly/Hentai-Park",
+        "weekly_stars": 11968
+      },
+      {
+        "rank": 4,
+        "repository": "langbot-app/LangBot",
+        "weekly_stars": 5036
+      },
+      {
+        "rank": 5,
+        "repository": "MiniMax-AI/minimax-code",
+        "weekly_stars": 1218
+      },
+      {
+        "rank": 6,
+        "repository": "magnitudedev/magnitude",
+        "weekly_stars": 7804
+      },
+      {
+        "rank": 7,
+        "repository": "koala73/worldmonitor",
+        "weekly_stars": 3337
+      },
+      {
+        "rank": 8,
+        "repository": "PurpleDoubleD/locally-uncensored",
+        "weekly_stars": 3996
+      },
+      {
+        "rank": 9,
+        "repository": "jesdga95/basalt",
+        "weekly_stars": 2937
+      },
+      {
+        "rank": 10,
+        "repository": "KKKKhazix/khazix-skills",
+        "weekly_stars": 1038
+      }
+    ],
+    "source": "https://github.com/trending?since=weekly"
+  },
+  "headline": "Kubernetes 1.38: Pod 리소스 조정과 GPU 분할 할당의 정식 지원",
+  "lead": {
+    "section": "cncf",
+    "url": "https://kubernetes.io/blog/2026/12/16/kubernetes-v1-38-release/"
+  },
+  "papers": [
+    {
+      "abstract_summary": "에이전트 하네스는 도구 호출과 오류 복구를 제어하지만 어느 시점에 무엇을 바꿔야 성과가 좋아지는지는 판단하기 어렵다. AnchorOpt는 실패 경로에서 중요한 개입 지점을 찾고, 그 지점에서 실행할 수 있는 작은 제어기를 순차적으로 최적화한다. 기존 에이전트 루프를 전면 수정하지 않고도 실제 과제 결과를 기준으로 하네스를 개선하려는 접근이다.",
+      "evidence": "full_text",
+      "findings": "BFCL Agent Memory와 AppWorld 등을 이용한 실험에서 공통 토큰 예산 비교 6건 중 5건의 TRAIN+DEV 성공률이 높았다. 별도 전이 실험에서 Gemma의 동일한 84개 테스트 질문을 다섯 블록으로 평가했을 때 자체 학습 제어기는 평균 11.0%p 개선을 보였다.",
+      "first_published": "2026-12-15",
+      "id": "arxiv:2612.25069",
+      "limitations": "구조화된 제어기 집합과 순차 탐색은 여러 변경이 함께 있어야 나타나는 효과를 놓칠 수 있다. 저자들은 일부 모델에서 전이 결과가 혼재했고 Qwen에서는 테스트 순개선이 없었다고 보고한다. 적응적으로 선택된 정책의 안전성이나 일반화는 별도 최종 평가가 필요하다.",
+      "method": "저자들은 실패한 실행을 역추적해 제어 지점을 찾고, 생성 전·도구 실행 전·실행 후에 각각 관찰하고 수행할 수 있는 동작을 구분했다. 각 지점에서 사용할 신호와 대응 정책을 탐색한 다음, 과제 성능이 개선된 제어기만 현재 하네스에 추가한다. 이후 남은 실패를 다시 분석해 다음 후보를 만든다.",
+      "practical_value": "에이전트 운영 시 도구 실행 전 검토와 실행 후 복구를 같은 개입으로 취급하지 않고, 경계별 가용 정보와 비용을 명시해 평가하는 데 참고할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.25069",
+        "https://arxiv.org/html/2612.25069v1"
+      ],
+      "tags": [
+        "agent",
+        "evaluation",
+        "harness"
+      ],
+      "title": "AnchorOpt: Structured Runtime Optimization in Agent Harnesses",
+      "topics": [
+        "agent harness",
+        "runtime control",
+        "optimization"
+      ],
+      "url": "https://arxiv.org/abs/2612.25069"
+    },
+    {
+      "abstract_summary": "LLM 평가자가 생성 결과를 잘못 분류하면 그 평가자가 산출한 통과율도 실제 시스템 성능과 달라질 수 있다. 이 논문은 사람의 검증 자료로 평가자의 오류율을 추정해 점수와 불확실성을 보정하는 기존 통계 방법을 설명한다. 전체 일치율만이 아니라 양성과 음성 각각의 오류를 공개해야 평가 결과를 재현하고 해석할 수 있다고 주장한다.",
+      "evidence": "full_text",
+      "findings": "JailbreakBench에서 평가자가 보고한 GPT-4 대상 공격 성공률 34.0%는 오분류 보정 후 27.0%, 95% 신뢰구간 15.1~39.0%로 추정됐다. 저자들은 전체 일치율만 알려진 경우에는 서로 다른 클래스별 오류 조합에 따라 보정 추정치가 22.6~45.6%일 수 있다고 설명한다.",
+      "first_published": "2026-12-15",
+      "id": "arxiv:2612.25066",
+      "limitations": "이 보정은 검증 표본에 포함되지 않은 영역이나 편향된 평가 대상 분포를 바로잡지 못한다. 클래스별 오류율도 측정 조건에 따라 달라질 수 있으므로 한 데이터셋의 수치를 다른 사용 사례에 그대로 적용할 수 없다.",
+      "method": "저자들은 사람의 레이블과 평가자의 판정을 비교해 클래스별 오분류율을 계산하고, 이를 이용해 평가자가 보고한 비율을 교정한다. 신뢰구간을 계산할 때는 평가 대상 표본의 변동뿐 아니라 제한된 검증 표본에서 오류율을 추정한 불확실성도 반영한다. 공개된 평가 사례 7건과 JailbreakBench를 다시 살펴봤다.",
+      "practical_value": "LLM-as-a-judge 결과를 출시나 위험 판단의 근거로 사용할 때 사람 검증 표본 수, 클래스별 오류율과 보정 신뢰구간을 함께 보고하도록 평가 절차를 설계할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.25066",
+        "https://arxiv.org/html/2612.25066v1"
+      ],
+      "tags": [
+        "evaluation",
+        "llm"
+      ],
+      "title": "From Judge Scores to Assurance Evidence: Correcting and Reporting LLM-as-a-Judge Metrics",
+      "topics": [
+        "LLM judge",
+        "calibration",
+        "evaluation uncertainty"
+      ],
+      "url": "https://arxiv.org/abs/2612.25066"
+    },
+    {
+      "abstract_summary": "검색 에이전트가 과거에 유용했던 절차를 찾아도 새 질문에 적용하면 오히려 오답을 유발할 수 있다. T²-Cache는 검색한 절차를 무조건 주입하지 않고 예상 이익과 손해 위험을 함께 따져 선택하거나 사용을 보류한다. 기억을 많이 찾는 것보다 언제 활용할지를 판단하는 문제가 중요하다는 점을 다룬다.",
+      "evidence": "full_text",
+      "findings": "네 다단계 질의응답 벤치마크 평균 정확일치율은 메모리 없는 Search-R1 대비 3B 모델에서 25.1%에서 32.0%, 7B 모델에서 32.5%에서 38.1%로 올랐다. 유사한 카드 사용 비율의 Contextual Risk 비교에서는 각각 1.26%p와 1.99%p 높았다.",
+      "first_published": "2026-12-15",
+      "id": "arxiv:2612.24730",
+      "limitations": "선택기 학습에는 에이전트 체크포인트마다 9만 회의 오프라인 비교 실행이 필요했다. 한 번에 카드 하나만 허용하며 위험 기준은 학습 분포에서 정했으므로 새로운 분포에 대한 정식 위험 보장은 없다.",
+      "method": "학습 단계에서 같은 질문에 절차 카드가 있을 때와 없을 때의 실행을 여러 번 비교해 효용과 손해 신호를 만든다. 별도 선택기는 검색된 상위 5개 카드의 이익과 위험을 평가하고 기준을 통과한 카드 하나만 주입한다. 배포 시에는 본 에이전트와 기억 저장소를 고정하며 추가 실행을 반복하지 않는다.",
+      "practical_value": "절차형 메모리를 도입할 때 검색 관련성 외에 잘못된 조언으로 인한 손해와 사용 보류 비율을 함께 측정할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.24730",
+        "https://arxiv.org/html/2612.24730v1"
+      ],
+      "tags": [
+        "agent",
+        "evaluation",
+        "memory",
+        "retrieval"
+      ],
+      "title": "T²-Cache: Selective Procedural Memory Intervention for Search Agents",
+      "topics": [
+        "procedural memory",
+        "search agents",
+        "risk-aware retrieval"
+      ],
+      "url": "https://arxiv.org/abs/2612.24730"
+    },
+    {
+      "abstract_summary": "에이전트 메모리의 정보가 충돌할 때 최신 기록 하나만 선택하면 검증되지 않은 정보나 오래된 사실을 확정 답변으로 내놓을 수 있다. CertMem은 사실의 출처와 유효 시점, 의존 관계를 보존하고 가능한 일관된 해석 모두에서 성립하는 답만 반환한다. 근거가 하나의 결론을 뒷받침하지 못하면 그 이유와 함께 판단을 보류한다.",
+      "evidence": "full_text",
+      "findings": "저자들이 일부 충돌에 늦게 기록된 과거 사실이나 검증되지 않은 보고를 추가한 FC-PO 실험에서, 해당 변형 비율이 30%일 때 유효 시점 덮어쓰기와 PRA의 오답률은 각각 50.3%, 47.2%였다. CertMem은 조사한 각 변형 비율에서 오답률이 1.5% 이하였다.",
+      "first_published": "2026-12-15",
+      "id": "arxiv:2612.24625",
+      "limitations": "평가 대상 세 벤치마크 중 두 개는 합성 사실 스트림이며, 결과는 논문이 설정한 제약·우선순위와 추출된 사실에 의존한다. 정확한 답을 보장한다는 의미론적 성질을 모든 자연어 입력에 대한 추출 정확도 보장으로 해석해서는 안 된다.",
+      "method": "LLM이 대화에서 추출한 사실을 버전과 제약조건, 삭제 및 의존 규칙과 함께 저장한다. 시스템은 출처와 시점으로 사실의 우선순위를 부분적으로 정하고, 우선순위에 맞게 복구한 모든 일관된 상태에서 참인 값만 답한다. 논문은 이 의미론의 성질을 분석하고 메모리 벤치마크 세 가지와 두 에이전트 하네스에서 비교했다.",
+      "practical_value": "변경 이력과 출처의 신뢰도가 중요한 장기 메모리에서 덮어쓰기 대신 충돌을 보존하고 근거 부족을 명시하는 설계에 참고할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.24625",
+        "https://arxiv.org/html/2612.24625v1"
+      ],
+      "tags": [
+        "agent",
+        "evaluation",
+        "memory"
+      ],
+      "title": "CertMem: Towards Reliable Long-Term Memory for LLM Agents via Certain Answers",
+      "topics": [
+        "long-term memory",
+        "conflict resolution",
+        "certain answers"
+      ],
+      "url": "https://arxiv.org/abs/2612.24625"
+    },
+    {
+      "abstract_summary": "도구가 많은 환경에서 관련성 높은 도구만 선택하면 실행에 필요한 인증이나 선행 호출이 빠질 수 있다. 반대로 불필요하게 위험한 도구를 함께 노출하면 공격과 오용의 여지가 늘어난다. ClosurePlan은 선행 조건을 충족하면서 위험과 토큰 예산을 고려해 계획 전에 도구 집합을 구성한다.",
+      "evidence": "full_text",
+      "findings": "AppWorld의 225개 과제와 다섯 계획 모델을 대상으로 2,500개 스키마 토큰 예산을 적용했을 때, 단순 관련도 상위 도구 선택의 과제 완료율은 모두 0.0%였다. ClosurePlan의 정확 풀이를 사용한 완료율은 모델별 8.9~29.8%였다.",
+      "first_published": "2026-12-15",
+      "id": "arxiv:2612.24421",
+      "limitations": "효과는 도구 의존성 그래프의 정확성에 영향을 받으며, 필요한 도구 자체의 오용은 사전 선택만으로 막을 수 없다. 장기 작업은 반복적인 도구 검색이 필요하고 ToolEmu 결과는 모델 기반 모의 평가라는 한계가 있다.",
+      "method": "저자들은 도구와 선행 조건의 AND-OR 관계를 그래프로 표현하고 예산과 위험을 고려하는 최적화 문제로 만든다. 정확한 혼합정수계획 방식과 더 빠른 근사 방식을 제시하며, 근사 결과의 경계가 충분하지 않을 때 정확한 풀이로 전환한다. 선택된 도구가 출발 상태에서 도달 가능한 선행 작업을 갖는지 검사한다.",
+      "practical_value": "도구 카탈로그에서 입력 조건과 권한 수준을 기계가 검증할 수 있게 정의하고, 관련도 검색뿐 아니라 실행 가능성과 노출 위험을 평가하는 기준으로 활용할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.24421",
+        "https://arxiv.org/html/2612.24421v1"
+      ],
+      "tags": [
+        "agent",
+        "evaluation",
+        "security",
+        "tool-use"
+      ],
+      "title": "ClosurePlan: Executable and Least-Privilege Action-Space Compilation for Multi-Step Tool Planning via AND-OR Precondition Closure",
+      "topics": [
+        "tool planning",
+        "least privilege",
+        "dependency closure"
+      ],
+      "url": "https://arxiv.org/abs/2612.24421"
+    }
+  ],
+  "repositories": [
+    {
+      "caution": "모델 서비스 사용 시 계정 또는 API 키 필요 · Bunny 코디네이터는 프리뷰",
+      "novelty": "new_entry",
+      "rank": 5,
+      "repository": "MiniMax-AI/minimax-code",
+      "sources": [
+        "https://github.com/trending?since=weekly",
+        "https://github.com/MiniMax-AI/minimax-code"
+      ],
+      "summary": "터미널 TUI·CLI·SDK·ACP를 제공하는 코딩 에이전트 하네스",
+      "tags": [
+        "coding-agent",
+        "developer-tools",
+        "harness",
+        "open-source"
+      ],
+      "url": "https://github.com/MiniMax-AI/minimax-code",
+      "use_case": "터미널에서 코딩 작업을 진행하거나 같은 런타임을 SDK와 CI 작업에 연결할 수 있다.",
+      "why_now": "주간 1,218 stars · QuickJS 기반 도구 호출과 컨텍스트 압축"
+    },
+    {
+      "caution": "읽기 전용 협업은 시스템 격리 대신 프롬프트와 사후 비교에 의존 · 설치 전 스크립트와 권한 검토",
+      "novelty": "new_entry",
+      "rank": 10,
+      "repository": "KKKKhazix/khazix-skills",
+      "sources": [
+        "https://github.com/trending?since=weekly",
+        "https://github.com/KKKKhazix/khazix-skills"
+      ],
+      "summary": "에이전트 간 협업·목표 작성·저장소 점검용 Agent Skills 모음",
+      "tags": [
+        "agent",
+        "developer-tools",
+        "open-source"
+      ],
+      "url": "https://github.com/KKKKhazix/khazix-skills",
+      "use_case": "서로 다른 코딩 에이전트의 검토를 요청하거나 장시간 작업의 목표와 검증 조건을 정리할 때 살펴볼 수 있다.",
+      "why_now": "주간 1,038 stars · Agent Skills 형식과 다수 CLI 지원"
+    },
+    {
+      "caution": "성인 전용 · 외부 콘텐츠와 지역별 법규 확인 · Android 외 플랫폼은 미성숙",
+      "novelty": "new_entry",
+      "rank": 3,
+      "repository": "twobirdsfly/Hentai-Park",
+      "sources": [
+        "https://github.com/trending?since=weekly",
+        "https://github.com/twobirdsfly/Hentai-Park"
+      ],
+      "summary": "성인용 콘텐츠 탐색·관리 클라이언트",
+      "tags": [
+        "open-source"
+      ],
+      "url": "https://github.com/twobirdsfly/Hentai-Park",
+      "use_case": "여러 외부 콘텐츠 사이트의 검색과 보관 기능을 한곳에서 제공한다.",
+      "why_now": "주간 11,968 stars · Android 중심 멀티플랫폼 개발"
+    }
+  ],
+  "schema_version": 2,
+  "summary": [
+    "Kubernetes 1.38이 공개됐다. Pod 단위 리소스 예산과 실행 중 크기 조정, Dynamic Resource Allocation(DRA)의 장치 분할 할당이 정식 기능으로 전환됐다.",
+    "Linux 노드에서는 Pod의 CPU·메모리·hugepage 예산을 공유하고 CPU와 메모리 요청·제한을 재생성 없이 조정할 수 있다. DRA 장치 드라이버는 분할 가능한 장치를 광고하고 스케줄러는 충돌하는 분할 할당을 막는다.",
+    "리소스와 가속기를 공유하는 워크로드 운영에 적용할 수 있지만, Pod 크기 조정에는 해당 기능을 구현한 컨테이너 런타임이 필요하다. LimitedSwap을 사용하는 노드는 업그레이드 전 변경된 swap 동작도 확인해야 한다."
+  ],
+  "teams": {
+    "highlights": [
+      {
+        "section": "github",
+        "text": "MiniMax Code는 터미널·SDK·ACP에서 사용하는 오픈소스 코딩 에이전트 런타임을 제공합니다.",
+        "url": "https://github.com/MiniMax-AI/minimax-code"
+      },
+      {
+        "section": "papers",
+        "text": "LLM 평가자의 오분류율을 반영하면 평가 점수와 신뢰구간이 달라질 수 있습니다.",
+        "url": "https://arxiv.org/abs/2612.25066"
+      },
+      {
+        "section": "community",
+        "text": "Redis는 개발 시스템 침해 대응과 패키지 서명 키 교체 내용을 공개했습니다.",
+        "url": "https://redis.io/blog/security-incident-redis-development-systems-122026/"
+      }
+    ],
+    "spotlight": [
+      "Kubernetes 1.38에서 Pod 단위 리소스와 실행 중 크기 조정, DRA 분할 장치가 정식 기능이 됐습니다. 크기 조정에는 지원 런타임이 필요하며 LimitedSwap 환경은 업그레이드 전 동작 변경을 확인해야 합니다."
+    ]
+  }
+}
