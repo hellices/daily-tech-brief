@@ -1,0 +1,466 @@
+{
+  "cncf": [
+    {
+      "category": "release",
+      "impact": "해당 버전 계열의 클러스터 운영자는 배포 중인 Cilium 버전과 관련 증상을 확인하고 각 계열의 릴리스 노트 및 업그레이드 절차를 검토할 수 있다.",
+      "published": "2026-12-17",
+      "sources": [
+        "https://github.com/cilium/cilium/releases/tag/v1.20.6",
+        "https://github.com/cilium/cilium/releases/tag/v1.19.12",
+        "https://github.com/cilium/cilium/releases/tag/v1.18.18"
+      ],
+      "summary": "세 유지보수 버전은 에이전트 시작 시 로드밸런싱 BPF 상태가 일시적으로 제거돼 서비스 트래픽이 짧게 중단될 수 있는 문제와 일부 identity 할당 오류를 수정한다.",
+      "tags": [
+        "kubernetes",
+        "networking",
+        "release"
+      ],
+      "title": "Cilium 1.20.6·1.19.12·1.18.18: 에이전트 재시작 및 트래픽 안정성 수정",
+      "url": "https://github.com/cilium/cilium/releases/tag/v1.20.6"
+    }
+  ],
+  "coverage": {
+    "cncf": {
+      "note": "12월 15~18일 CNCF 소식과 주요 프로젝트 릴리스를 검토했습니다. 이미 소개한 Kubernetes와 Argo CD 변경은 제외하고 Cilium의 주요 수정 1건을 선정했습니다.",
+      "sources": [
+        "https://www.cncf.io/announcements/feed/",
+        "https://www.cncf.io/blog/feed/",
+        "https://github.com/cilium/cilium/releases"
+      ],
+      "status": "partial"
+    },
+    "community": {
+      "note": "최근 1~3일의 Hacker News와 GeekNews 피드를 검토해 중복 사건을 묶었습니다. Reddit LocalLLaMA와 MachineLearning에서는 공개 게시물을 확보하지 못했습니다.",
+      "sources": [
+        "https://news.ycombinator.com/rss",
+        "https://news.hada.io/rss/news",
+        "https://www.reddit.com/r/LocalLLaMA/top/?t=week",
+        "https://www.reddit.com/r/MachineLearning/top/?t=week"
+      ],
+      "status": "partial"
+    },
+    "github": {
+      "note": "12월 18일 주간 Trending 상위 10개를 관측했습니다. 기존 소개 이력에 없는 저장소는 1개였습니다.",
+      "sources": [
+        "https://github.com/trending?since=weekly"
+      ],
+      "status": "ok"
+    },
+    "papers": {
+      "note": "2026년 6월 18일 이후 최초 공개되고 최근 7일 소개되지 않은 논문 중 본문을 확인한 5편입니다.",
+      "sources": [
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://arxiv.org/list/cs.CL/recent"
+      ],
+      "status": "ok"
+    }
+  },
+  "date": "2026-12-18",
+  "discussions": [
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50940325",
+        "https://news.hada.io/topic?id=39191"
+      ],
+      "tags": [
+        "inference",
+        "llm"
+      ],
+      "title": "Mistral 5 Nano·Flash 오픈 웨이트 모델 프리뷰",
+      "url": "https://mistral.ai/news/mistral-5/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50936753",
+        "https://news.hada.io/topic?id=39184"
+      ],
+      "tags": [
+        "coding-agent",
+        "developer-tools",
+        "release"
+      ],
+      "title": "OpenCode 2.6.0의 Rune 기반 데스크톱 전환",
+      "url": "https://opencode.ai/changelog/v2.6.0"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50938868",
+        "https://news.hada.io/topic?id=39190"
+      ],
+      "tags": [
+        "agent",
+        "evaluation"
+      ],
+      "title": "Claude Conjectures 생물학 연구 가설 카탈로그",
+      "url": "https://www.anthropic.com/conjectures"
+    },
+    {
+      "sources": [
+        "https://news.hada.io/topic?id=39180"
+      ],
+      "tags": [
+        "release",
+        "security",
+        "storage"
+      ],
+      "title": "PgBouncer 1.26.2 보안 수정",
+      "url": "https://www.pgbouncer.org/2026/12/pgbouncer-1-26-2.html"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50936130"
+      ],
+      "tags": [
+        "developer-tools",
+        "security"
+      ],
+      "title": "PHP 멀티바이트 로케일의 셸 이스케이프 취약점",
+      "url": "https://github.com/php/php-src/security/advisories/GHSA-8w5p-3fr7-83xp"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50938897"
+      ],
+      "tags": [
+        "developer-tools",
+        "release"
+      ],
+      "title": "Go 1.28 릴리스 후보와 초안 릴리스 노트",
+      "url": "https://go.dev/doc/go1.28"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50944081"
+      ],
+      "tags": [
+        "open-source",
+        "performance"
+      ],
+      "title": "Kitten Red 무손실 압축 라이브러리",
+      "url": "https://github.com/FedNazar/KittenRed"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50940786"
+      ],
+      "tags": [
+        "developer-tools",
+        "release"
+      ],
+      "title": "Mojo 1.3.0 릴리스",
+      "url": "https://mojolang.org/releases/v1.3.0/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50939439"
+      ],
+      "tags": [
+        "security"
+      ],
+      "title": "1Password 자동완성 메뉴의 정보 노출 분석",
+      "url": "https://www.terra.security/blog/1leak-1password-autofill-leak"
+    }
+  ],
+  "generated_at": "2026-12-18T09:19:51+09:00",
+  "github_featured": [
+    "shanraisshan/claude-code-best-practice"
+  ],
+  "github_previous_snapshot": {
+    "captured_at": "2026-12-17T08:20:23+09:00",
+    "entries": [
+      {
+        "rank": 1,
+        "repository": "mksglu/context-mode",
+        "weekly_stars": 5826
+      },
+      {
+        "rank": 2,
+        "repository": "BitterSecurity/Decepticon",
+        "weekly_stars": 5745
+      },
+      {
+        "rank": 3,
+        "repository": "twobirdsfly/Hentai-Park",
+        "weekly_stars": 11968
+      },
+      {
+        "rank": 4,
+        "repository": "langbot-app/LangBot",
+        "weekly_stars": 5036
+      },
+      {
+        "rank": 5,
+        "repository": "MiniMax-AI/minimax-code",
+        "weekly_stars": 1218
+      },
+      {
+        "rank": 6,
+        "repository": "magnitudedev/magnitude",
+        "weekly_stars": 7804
+      },
+      {
+        "rank": 7,
+        "repository": "koala73/worldmonitor",
+        "weekly_stars": 3337
+      },
+      {
+        "rank": 8,
+        "repository": "PurpleDoubleD/locally-uncensored",
+        "weekly_stars": 3996
+      },
+      {
+        "rank": 9,
+        "repository": "jesdga95/basalt",
+        "weekly_stars": 2937
+      },
+      {
+        "rank": 10,
+        "repository": "KKKKhazix/khazix-skills",
+        "weekly_stars": 1038
+      }
+    ],
+    "source": "https://github.com/trending?since=weekly"
+  },
+  "github_snapshot": {
+    "captured_at": "2026-12-18T09:16:18+09:00",
+    "entries": [
+      {
+        "rank": 1,
+        "repository": "BitterSecurity/Decepticon",
+        "weekly_stars": 8324
+      },
+      {
+        "rank": 2,
+        "repository": "twobirdsfly/Hentai-Park",
+        "weekly_stars": 13305
+      },
+      {
+        "rank": 3,
+        "repository": "mksglu/context-mode",
+        "weekly_stars": 6461
+      },
+      {
+        "rank": 4,
+        "repository": "langbot-app/LangBot",
+        "weekly_stars": 4378
+      },
+      {
+        "rank": 5,
+        "repository": "magnitudedev/magnitude",
+        "weekly_stars": 5835
+      },
+      {
+        "rank": 6,
+        "repository": "koala73/worldmonitor",
+        "weekly_stars": 3418
+      },
+      {
+        "rank": 7,
+        "repository": "openai/plugins",
+        "weekly_stars": 2209
+      },
+      {
+        "rank": 8,
+        "repository": "MiniMax-AI/minimax-code",
+        "weekly_stars": 940
+      },
+      {
+        "rank": 9,
+        "repository": "KKKKhazix/khazix-skills",
+        "weekly_stars": 952
+      },
+      {
+        "rank": 10,
+        "repository": "shanraisshan/claude-code-best-practice",
+        "weekly_stars": 2256
+      }
+    ],
+    "source": "https://github.com/trending?since=weekly"
+  },
+  "headline": "Agent Memory: 화자별 관계 표현의 잘못된 엔터티 병합",
+  "lead": {
+    "section": "papers",
+    "url": "https://arxiv.org/abs/2612.25673"
+  },
+  "papers": [
+    {
+      "abstract_summary": "대화 메모리는 여러 사람의 발언에서 사실을 추출하지만 ‘우리 엄마’ 같은 표현은 누가 말했는지에 따라 가리키는 사람이 달라진다. 이를 문구만으로 묶으면 서로 다른 사람의 속성이 하나로 합쳐질 수 있다. 이 연구는 저장소 내부의 잘못된 병합과 이후 답변의 잘못된 귀속을 각각 측정한다.",
+      "evidence": "full_text",
+      "findings": "Graphiti는 상대 표현 대화 120건 중 39건, 명시 표현 대화 120건 중 3건에서 병합 또는 잘못된 저장을 보였다. Cognee는 각각 19건과 3건, Mem0는 11건과 3건이었다. 연구진은 Graphiti의 저장 판독에서 알려진 한 종류의 오탐을 제거해도 차이가 남는다고 보고했다.",
+      "first_published": "2026-12-16",
+      "id": "arxiv:2612.25673",
+      "limitations": "대화는 짧은 합성 자료이고 각 시스템의 특정 버전과 공통 전사 입력 설정만 사용했다. 이름을 넣은 비교 문장은 소유 표현과 단어 중복도 함께 바뀌므로 오류 원인을 소유 표현 하나로 단정할 수 없다. 저장소 판독 도구의 오탐과 재실행 변동도 있다.",
+      "method": "연구진은 두 화자가 같은 친족 관계를 말하는 짧은 합성 대화 120쌍을 만들었다. 한쪽은 화자 기준의 상대 표현을, 다른 쪽은 사람 이름을 명시한 표현을 사용한다. 별도 화자 ID 없이 Graphiti, Cognee, Mem0에 같은 전사 기록을 넣고 저장된 사실과 공통 판독기가 답한 결과를 비교했다.",
+      "practical_value": "다중 사용자 메모리에서는 관계 정보를 저장할 때 화자와 시점을 보존하고, 답변뿐 아니라 엔터티 병합 과정과 저장 결과를 별도로 검사할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.25673",
+        "https://arxiv.org/html/2612.25673v1"
+      ],
+      "tags": [
+        "agent",
+        "evaluation",
+        "memory"
+      ],
+      "title": "My Mom Is Not Your Mom: Measuring False Merges of Context-Dependent Reference in Agent Memory",
+      "topics": [
+        "agent memory",
+        "entity resolution",
+        "speaker attribution"
+      ],
+      "url": "https://arxiv.org/abs/2612.25673"
+    },
+    {
+      "abstract_summary": "작은 언어모델 에이전트는 긴 작업에서 실패한 원인을 스스로 설명하고 수정하기 어려울 수 있다. PinPatch는 시연으로 만든 실행 절차가 대부분의 동작을 담당하고, 과제 성공 여부로 학습한 작은 판별기가 실패와 관련된 단계를 찾도록 한다. 모델을 다시 학습시키지 않고 절차를 수정해 확인하는 방식이다.",
+      "evidence": "full_text",
+      "findings": "Qwen2.5-7B 기반 AgentGym 평가에서 PinPatch는 ALFWorld 200개 중 190개를 해결했다. 논문의 미세 조정 비교군은 161~170개를 해결했으며, 에피소드당 LLM 호출은 PinPatch가 평균 0.1회, 미세 조정 비교군은 15~16회였다. ScienceWorld에서는 추가 탐색으로 학습한 RFT가 129개로 PinPatch의 118개보다 많았다.",
+      "first_published": "2026-12-16",
+      "id": "arxiv:2612.25716",
+      "limitations": "절차와 매크로는 훈련 시연 및 환경별 유도 규칙에 의존하며 테스트 구성은 각 조건에서 한 번 실행됐다. 네 개의 텍스트 기반 환경에서 얻은 결과이므로 임의의 실제 업무 자동화로 일반화할 수 없다.",
+      "method": "시스템은 훈련 시연에서 작업별 절차와 이동 매크로를 만들고, 선택·오류 복구·마무리가 필요한 시점에만 LLM을 호출한다. 고정된 모델의 은닉 상태와 에피소드 결과로 실패 가능 동작과 수정할 단계를 추정한다. 제안한 수정은 재실행으로 검증해 개선될 때만 유지한다.",
+      "practical_value": "반복 작업에서 검증 가능한 절차 실행과 LLM의 예외 처리를 분리하고, 절차 수정은 실제 재실행 결과로 승인하는 설계에 참고할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.25716",
+        "https://arxiv.org/html/2612.25716v1"
+      ],
+      "tags": [
+        "agent",
+        "evaluation",
+        "harness"
+      ],
+      "title": "PinPatch: Self-Evolving Agent Procedures that Learn from Failure without Self-Diagnosis",
+      "topics": [
+        "agent procedures",
+        "failure attribution",
+        "runtime"
+      ],
+      "url": "https://arxiv.org/abs/2612.25716"
+    },
+    {
+      "abstract_summary": "위임받은 에이전트가 외부 문서의 악성 지시를 따를 때 불확실성이 높아질 것이라고 기대하기 쉽다. 이 연구는 작업자의 응답 분포를 이용한 불확실성 지표가 실제로 사용자 요구 위반을 찾는지 실험한다. 자신감이 높은 행동이라도 원래 요청과 어긋날 수 있음을 보여준다.",
+      "evidence": "full_text",
+      "findings": "간접 지시가 있는 조건에서 Qwen2.5-7B의 불확실성 탐지 AUROC는 0.49, Llama-3.1-8B는 0.29였다. 같은 위반을 단계별 평가자로 판별한 AUROC는 각각 0.83과 0.81이었다. 단, 평가자에게 위반된 원래 요구가 전달되지 않으면 이 검사도 적절한 근거를 잃었다.",
+      "first_published": "2026-12-16",
+      "id": "arxiv:2612.26947",
+      "limitations": "실험은 합성 호텔 선택 과제와 고정된 공격 문구, 두 소형 모델에 한정됐다. 정답이 한 단어인 설정이므로 복잡한 문장 응답에서 의미적 엔트로피를 묶는 과정은 평가하지 못했다.",
+      "method": "스크립트로 만든 관리자가 세 가지 조건을 만족하는 호텔 선택 업무를 작업자 모델에 위임한다. 연구진은 명확한 요구, 불명확한 요구, 호텔 설명에 삽입된 간접 지시를 비교하고 의미적 엔트로피와 단계별 LLM 평가자의 탐지 성능을 측정했다. 임계값을 정한 과제와 보고용 과제는 분리했다.",
+      "practical_value": "에이전트 감시에서 자신감 점수만 의존하기보다 원래 사용자의 요구를 위임 단계와 행동 기록에 연결해 검토하는 통제 설계에 참고할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.26947",
+        "https://arxiv.org/html/2612.26947v1"
+      ],
+      "tags": [
+        "agent",
+        "evaluation",
+        "security"
+      ],
+      "title": "Confidently Noncompliant: Limits of Uncertainty-Based Monitoring for Delegated LLM Agents",
+      "topics": [
+        "agent monitoring",
+        "prompt injection",
+        "uncertainty"
+      ],
+      "url": "https://arxiv.org/abs/2612.26947"
+    },
+    {
+      "abstract_summary": "Speculative decoding은 작은 초안 모델이 제안한 토큰을 큰 대상 모델이 함께 검증해 생성 속도를 높인다. 트리 검증에서 예상이 어긋나면 이미 점수를 계산한 다른 분기도 버려질 수 있다. ReTree는 대상 모델의 점수와 과거 빈도를 확인해 일부 분기를 재사용하며 추가 학습 없이 검증된 토큰의 활용도를 높인다.",
+      "evidence": "full_text",
+      "findings": "H100에서 Qwen3-4B와 8B를 온도 0, 비루트 노드 16개 조건으로 평가했을 때, 일곱 과제의 평균 디코딩 가속도는 DDTree보다 각각 10.5%, 9.3% 높았다. 이 디코딩 시간 비교는 프롬프트 사전 처리와 최초 초안 생성을 제외한다.",
+      "first_published": "2026-12-16",
+      "id": "arxiv:2612.26034",
+      "limitations": "분기 복구는 대상 모델의 출력 분포를 바꾸므로 무손실 검증이 아니다. 품질 평가는 특정 모델과 16개 노드 조건에 집중됐으며, 다른 서빙 시스템과 구성에서의 성능은 추가 검증이 필요하다.",
+      "method": "ReTree는 고정된 노드 예산으로 초안 트리를 구성하고 대상 모델로 한 번 검증한다. 예상과 실제가 어긋나면 트리 안의 다른 후보에 대해 대상 확률과 이전 관측 빈도, 종료 토큰 조건을 확인한다. 조건을 충족한 분기에서는 이미 계산된 점수를 재사용해 계속 진행하고, 없으면 대상 토큰을 출력한 뒤 해당 회차를 끝낸다.",
+      "practical_value": "추론 최적화 시 검증한 후보의 재사용으로 얻는 속도뿐 아니라 출력 변화와 종단 간 지연을 함께 측정해야 함을 보여준다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.26034",
+        "https://arxiv.org/html/2612.26034v1"
+      ],
+      "tags": [
+        "inference",
+        "llm",
+        "performance"
+      ],
+      "title": "ReTree: Reusing Target-Scored Branches for Training-Free Speculative Decoding to Accelerate LLM Inference",
+      "topics": [
+        "speculative decoding",
+        "inference",
+        "tree verification"
+      ],
+      "url": "https://arxiv.org/abs/2612.26034"
+    },
+    {
+      "abstract_summary": "에이전트 행동을 감사할 때 같은 동작이라도 주문 상태나 권한 유효기간에 따라 적용되는 규칙이 달라질 수 있다. C-Bench는 규칙이 언제 적용되고 만료되는지를 평가자가 추적하는지 시험한다. 개별 판정 정확도만으로는 상태 변화에 따른 판단 실패를 가릴 수 있다는 문제를 제기한다.",
+      "evidence": "full_text",
+      "findings": "실험에서 개별 항목 최고 정확도는 Claude Opus 4.8의 81.08%였고, 대비 쌍을 모두 맞힌 최고 점수는 다른 평가자인 Gemini 3.1 Pro의 18.58%였다. 전문가 주석의 pair-exact는 85.62%였다. 두 모델 수치는 서로 다른 평가자가 서로 다른 지표에서 기록한 최고값이다.",
+      "first_published": "2026-12-16",
+      "id": "arxiv:2612.25888",
+      "limitations": "대비 쌍과 다수 평가 경로는 구성된 자료이며, 실제 기록을 이용한 검증은 일부 표본에서만 이뤄졌다. 제시된 점수를 모든 실제 운영 정책이나 다른 평가 설정의 성능으로 일반화할 수 없다.",
+      "method": "연구진은 금융, 의료, 쇼핑, 코드 영역의 규칙을 발동 조건·전제·범위·만료 조건으로 정리한다. 한 가지 결정적 상태만 다른 두 실행 경로를 만들고 두 경로를 모두 올바르게 판정한 경우에만 pair-exact 점수를 준다. 개별 정확도와 이 대비 쌍 지표를 여러 LLM 평가자 및 전문가 주석과 비교했다.",
+      "practical_value": "에이전트 감사 테스트에 상태만 바뀐 반례 쌍을 포함해, 평가자가 현재 권한과 규칙의 적용 여부를 실제로 구별하는지 확인할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.25888",
+        "https://arxiv.org/html/2612.25888v1"
+      ],
+      "tags": [
+        "agent",
+        "evaluation",
+        "security"
+      ],
+      "title": "C-Bench: State-Conditional Rubric Compliance for Agent Trajectory Auditing",
+      "topics": [
+        "agent evaluation",
+        "state tracking",
+        "LLM judge"
+      ],
+      "url": "https://arxiv.org/abs/2612.25888"
+    }
+  ],
+  "repositories": [
+    {
+      "caution": "커뮤니티 선별 자료 · 기능과 권한 설정은 공식 문서 및 사용 환경에서 재확인",
+      "novelty": "new_entry",
+      "rank": 10,
+      "repository": "shanraisshan/claude-code-best-practice",
+      "sources": [
+        "https://github.com/trending?since=weekly",
+        "https://github.com/shanraisshan/claude-code-best-practice"
+      ],
+      "summary": "Claude Code 워크플로·에이전트·스킬·설정 사례 모음",
+      "tags": [
+        "coding-agent",
+        "developer-tools",
+        "open-source"
+      ],
+      "url": "https://github.com/shanraisshan/claude-code-best-practice",
+      "use_case": "코딩 에이전트의 계획·실행·검토 흐름이나 다른 모델과의 협업 방법을 비교할 때 참고할 수 있다.",
+      "why_now": "주간 2,256 stars · Command→Agent→Skill 구성 예시"
+    }
+  ],
+  "schema_version": 2,
+  "summary": [
+    "여러 사람이 같은 대화에서 ‘우리 엄마’라고 말할 때, 에이전트 메모리가 두 표현을 같은 사람으로 취급하면 서로 다른 사람의 정보가 뒤섞일 수 있다. 새로운 연구는 이런 관계 표현이 저장 단계에서 어떻게 잘못 결합되는지 살펴봤다.",
+    "연구진이 만든 두 화자의 대화 120쌍을 비교한 실험에서 Graphiti는 상대 표현을 사용한 기록 39건과 이름을 명시한 기록 3건에서 정보 병합 또는 잘못된 저장을 보였다. Cognee와 Mem0에서도 상대 표현을 쓴 경우 오류가 더 많았다.",
+    "장기 메모리의 품질을 답변 정확도뿐 아니라 저장된 엔터티와 출처 기준으로 점검할 필요가 있다. 다만 실험은 짧은 합성 대화와 특정 설정에 한정되며, 비교 문장의 차이에는 소유 표현 제거와 이름 추가가 함께 포함된다."
+  ],
+  "teams": {
+    "highlights": [
+      {
+        "section": "cncf",
+        "text": "Cilium 1.20.6은 에이전트 시작 시 일시적인 서비스 트래픽 중단을 일으킬 수 있는 문제 등을 수정했습니다.",
+        "url": "https://github.com/cilium/cilium/releases/tag/v1.20.6"
+      },
+      {
+        "section": "github",
+        "text": "Claude Code 워크플로와 에이전트·스킬 활용 사례를 모은 저장소가 주간 Trending에 진입했습니다.",
+        "url": "https://github.com/shanraisshan/claude-code-best-practice"
+      },
+      {
+        "section": "papers",
+        "text": "ReTree는 검증이 어긋난 뒤 이미 계산한 후보 분기를 재사용해 디코딩을 가속하지만 출력 분포는 달라질 수 있습니다.",
+        "url": "https://arxiv.org/abs/2612.26034"
+      }
+    ],
+    "spotlight": [
+      "에이전트 메모리가 ‘우리 엄마’처럼 화자에 따라 달라지는 표현을 잘못 합칠 수 있다는 연구가 공개됐습니다. 120쌍의 짧은 합성 대화를 비교한 결과이므로 실제 환경의 오류율로 일반화할 수는 없습니다."
+    ]
+  }
+}
