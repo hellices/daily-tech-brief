@@ -1,0 +1,535 @@
+{
+  "cncf": [
+    {
+      "category": "security",
+      "impact": "운영자는 사용 중인 버전과 클러스터 간 접근, Ambient 정책 및 외부 CA 사용 여부를 확인하고 각 권고의 영향 조건과 수정 버전을 검토할 수 있다. 멀티클러스터 비밀정보 노출 권고는 단일 클러스터에 적용되지 않는다.",
+      "published": "2026-12-17",
+      "sources": [
+        "https://istio.io/latest/news/releases/1.32.x/announcing-1.32.2/",
+        "https://github.com/istio/istio/security/advisories/GHSA-5fmr-m6jq-h632",
+        "https://github.com/istio/istio/security/advisories/GHSA-6v6w-3mxm-pq9g",
+        "https://github.com/istio/istio/security/advisories/GHSA-232f-jhpg-rvj4",
+        "https://github.com/istio/istio/security/advisories/GHSA-9437-hqf7-89h4"
+      ],
+      "summary": "세 유지보수 릴리스는 멀티클러스터에서 특정 인증 연결의 다른 클러스터 비밀정보 접근 문제와 Ambient 모드의 일부 정책 미적용 문제를 수정한다. 별도로 외부 인증서 발급 체인을 사용하는 일부 Ambient 환경의 신원 위장과 istiod 메모리 고갈 문제도 해결한다.",
+      "tags": [
+        "kubernetes",
+        "networking",
+        "release",
+        "security"
+      ],
+      "title": "Istio 1.32.2·1.31.6·1.30.10 보안 수정",
+      "url": "https://istio.io/latest/news/releases/1.32.x/announcing-1.32.2/"
+    }
+  ],
+  "coverage": {
+    "cncf": {
+      "note": "12월 16~19일 CNCF 소식과 주요 프로젝트 변경을 검토했습니다. 이미 소개한 변경은 제외하고 Istio의 관련 보안 수정 릴리스를 한 항목으로 묶었습니다. 전체 프로젝트를 망라한 검토는 아닙니다.",
+      "sources": [
+        "https://www.cncf.io/announcements/",
+        "https://www.cncf.io/blog/",
+        "https://istio.io/latest/news/releases/1.32.x/announcing-1.32.2/"
+      ],
+      "status": "partial"
+    },
+    "community": {
+      "note": "최근 1~3일의 Hacker News와 GeekNews를 검토하고 중복 사건을 묶었습니다. Reddit에서는 요청한 커뮤니티의 게시물 목록을 확보하지 못했습니다.",
+      "sources": [
+        "https://hacker-news.firebaseio.com/v0/topstories.json",
+        "https://news.hada.io/rss/news",
+        "https://www.reddit.com/r/LocalLLaMA/top/?t=week",
+        "https://www.reddit.com/r/MachineLearning/top/?t=week",
+        "https://www.reddit.com/r/programming/top/?t=week",
+        "https://www.reddit.com/r/kubernetes/top/?t=week"
+      ],
+      "status": "partial"
+    },
+    "github": {
+      "note": "12월 19일 주간 Trending 상위 10개를 관측했고 이 중 이전 소개 이력이 없는 저장소 3개를 확인했습니다.",
+      "sources": [
+        "https://github.com/trending?since=weekly"
+      ],
+      "status": "ok"
+    },
+    "papers": {
+      "note": "2026년 6월 19일 이후 최초 공개되고 최근 7일 소개되지 않은 논문 중 본문을 확인한 5편입니다.",
+      "sources": [
+        "https://arxiv.org/list/cs.AI/recent",
+        "https://arxiv.org/list/cs.CL/recent",
+        "https://arxiv.org/list/cs.LG/recent"
+      ],
+      "status": "ok"
+    }
+  },
+  "date": "2026-12-19",
+  "discussions": [
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50958822",
+        "https://news.ycombinator.com/item?id=50953345"
+      ],
+      "tags": [
+        "developer-tools",
+        "security"
+      ],
+      "title": "형식 검증된 Rattle 파서에서 발견된 세 가지 오류",
+      "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50957123"
+      ],
+      "tags": [
+        "distributed-systems",
+        "storage"
+      ],
+      "title": "CockroachDB와 Pebble 신규 버전 소스 비공개 전환",
+      "url": "https://www.cockroachlabs.com/blog/source-code-protection/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50957204",
+        "https://news.hada.io/topic?id=39289"
+      ],
+      "tags": [
+        "developer-tools",
+        "security"
+      ],
+      "title": "Redis GitHub 계정 침해와 패키지 서명 키 교체",
+      "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50952346"
+      ],
+      "tags": [
+        "inference",
+        "performance"
+      ],
+      "title": "Gemma 4 데스크톱 추론을 위한 LiteRT 가속기",
+      "url": "https://developers.googleblog.com/run-gemma-4-faster-on-desktop-with-new-litert-accelerators/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50953587"
+      ],
+      "tags": [
+        "llm",
+        "multi-agent"
+      ],
+      "title": "Gemini Helium 모델 공개",
+      "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50956530"
+      ],
+      "tags": [
+        "inference",
+        "open-source",
+        "performance"
+      ],
+      "title": "chonk.cpp의 단일 GPU MoE 모델 추론",
+      "url": "https://github.com/V3sr/chonk.cpp"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50960304"
+      ],
+      "tags": [
+        "governance",
+        "llm"
+      ],
+      "title": "Anthropic의 LLM 사전학습 연구 사용 제한 확대",
+      "url": "https://www.anthropic.com/news/expanding-safeguards-ai-research"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50957517",
+        "https://news.hada.io/topic?id=39267"
+      ],
+      "tags": [
+        "inference",
+        "multimodal"
+      ],
+      "title": "Muse Glimmer 1.5 로컬 멀티모달 모델",
+      "url": "https://huggingface.co/meta-models/Muse-Glimmer-1.5-30B"
+    },
+    {
+      "sources": [
+        "https://news.hada.io/topic?id=39246"
+      ],
+      "tags": [
+        "agent",
+        "developer-tools",
+        "open-source"
+      ],
+      "title": "Dive Makeup 데스크톱 화면 안내 도구",
+      "url": "https://github.com/web-casa/divemakeup"
+    },
+    {
+      "sources": [
+        "https://news.ycombinator.com/item?id=50957839",
+        "https://news.hada.io/topic?id=39290"
+      ],
+      "tags": [
+        "open-source",
+        "release",
+        "storage"
+      ],
+      "title": "Immich 4.0: 패스키와 백업 기능",
+      "url": "https://immich.app/blog/v4.0.0-release"
+    },
+    {
+      "sources": [
+        "https://news.hada.io/topic?id=39266"
+      ],
+      "tags": [
+        "developer-tools",
+        "open-source"
+      ],
+      "title": "Quiet: Rust 기반 로컬 노트와 화이트보드",
+      "url": "https://github.com/s1dashu/quiet-md"
+    }
+  ],
+  "generated_at": "2026-12-19T14:10:11+09:00",
+  "github_featured": [
+    "zed-industries/gpui",
+    "Ray-lea/Argus"
+  ],
+  "github_previous_snapshot": {
+    "captured_at": "2026-12-18T09:16:18+09:00",
+    "entries": [
+      {
+        "rank": 1,
+        "repository": "BitterSecurity/Decepticon",
+        "weekly_stars": 8324
+      },
+      {
+        "rank": 2,
+        "repository": "twobirdsfly/Hentai-Park",
+        "weekly_stars": 13305
+      },
+      {
+        "rank": 3,
+        "repository": "mksglu/context-mode",
+        "weekly_stars": 6461
+      },
+      {
+        "rank": 4,
+        "repository": "langbot-app/LangBot",
+        "weekly_stars": 4378
+      },
+      {
+        "rank": 5,
+        "repository": "magnitudedev/magnitude",
+        "weekly_stars": 5835
+      },
+      {
+        "rank": 6,
+        "repository": "koala73/worldmonitor",
+        "weekly_stars": 3418
+      },
+      {
+        "rank": 7,
+        "repository": "openai/plugins",
+        "weekly_stars": 2209
+      },
+      {
+        "rank": 8,
+        "repository": "MiniMax-AI/minimax-code",
+        "weekly_stars": 940
+      },
+      {
+        "rank": 9,
+        "repository": "KKKKhazix/khazix-skills",
+        "weekly_stars": 952
+      },
+      {
+        "rank": 10,
+        "repository": "shanraisshan/claude-code-best-practice",
+        "weekly_stars": 2256
+      }
+    ],
+    "source": "https://github.com/trending?since=weekly"
+  },
+  "github_snapshot": {
+    "captured_at": "2026-12-19T14:05:31+09:00",
+    "entries": [
+      {
+        "rank": 1,
+        "repository": "BitterSecurity/Decepticon",
+        "weekly_stars": 8898
+      },
+      {
+        "rank": 2,
+        "repository": "twobirdsfly/Hentai-Park",
+        "weekly_stars": 12361
+      },
+      {
+        "rank": 3,
+        "repository": "mksglu/context-mode",
+        "weekly_stars": 6346
+      },
+      {
+        "rank": 4,
+        "repository": "openai/plugins",
+        "weekly_stars": 3250
+      },
+      {
+        "rank": 5,
+        "repository": "langbot-app/LangBot",
+        "weekly_stars": 3197
+      },
+      {
+        "rank": 6,
+        "repository": "Ray-lea/Argus",
+        "weekly_stars": 11510
+      },
+      {
+        "rank": 7,
+        "repository": "zed-industries/gpui",
+        "weekly_stars": 2593
+      },
+      {
+        "rank": 8,
+        "repository": "shanraisshan/claude-code-best-practice",
+        "weekly_stars": 3360
+      },
+      {
+        "rank": 9,
+        "repository": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+        "weekly_stars": 293
+      },
+      {
+        "rank": 10,
+        "repository": "magnitudedev/magnitude",
+        "weekly_stars": 4978
+      }
+    ],
+    "source": "https://github.com/trending?since=weekly"
+  },
+  "headline": "Istio: 멀티클러스터 인증과 Ambient 정책 보안 수정",
+  "lead": {
+    "section": "cncf",
+    "url": "https://istio.io/latest/news/releases/1.32.x/announcing-1.32.2/"
+  },
+  "papers": [
+    {
+      "abstract_summary": "양방향 음성 모델은 듣기와 말하기를 동시에 처리하므로 침묵 중에도 KV 캐시가 늘어난다. 오래된 정보를 일괄 삭제하면 발화 순서를 제어하거나 답변 내용을 유지하는 데 필요한 토큰을 잃을 수 있다. DuplexKV는 캐시에 남길 토큰을 학습하고 실제 응답의 평가 결과로 선택 기준을 조정한다.",
+      "evidence": "full_text",
+      "findings": "Full-Duplex-Bench의 끼어들기 과제에서 헤드당 32토큰을 보관한 Raon-SpeechChat의 평가 점수는 DuplexKV 3.53에서 JET 적용 후 3.90으로 높아졌고 발화권 획득률은 0.98이었다. R-KV의 점수는 3.78이었지만 획득률은 0.59였다. 점수는 모델이 실제로 발화권을 획득한 에피소드에서만 계산됐다.",
+      "first_published": "2026-12-17",
+      "id": "arxiv:2612.29415",
+      "limitations": "학습과 평가에 LLM 평가자의 판단이 쓰였으며 결과는 두 모델과 해당 과제 설정에 한정된다. 최대 24분의 장시간 비교에서는 Raon-SpeechChat이 전체 캐시에서도 4분 이후 발화권을 거의 얻지 못해 삭제 정책 비교에서 제외됐다.",
+      "method": "연구진은 두 음성 모델에서 화자와 토큰 내용에 따른 캐시 삭제 영향을 분석했다. DuplexKV는 제한된 캐시 예산 아래 모델과 함께 학습한 게이트의 점수에 어텐션과 최신성 순위를 결합한다. 추가 기법 JET는 모델이 생성한 응답에 대한 LLM 평가를 이용해 삭제 경계의 게이트를 조정한다.",
+      "practical_value": "실시간 음성 서비스의 메모리를 줄일 때 평균 답변 점수와 함께 응답 자체를 시작한 비율, 긴 세션에서의 품질을 따로 확인할 필요가 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.29415",
+        "https://arxiv.org/html/2612.29415v1"
+      ],
+      "tags": [
+        "evaluation",
+        "inference",
+        "memory",
+        "multimodal"
+      ],
+      "title": "DuplexKV: Understanding and Learning KV Cache Eviction in Full-Duplex Speech Models",
+      "topics": [
+        "full-duplex speech",
+        "KV cache",
+        "turn-taking"
+      ],
+      "url": "https://arxiv.org/abs/2612.29415"
+    },
+    {
+      "abstract_summary": "확산 언어모델은 여러 토큰을 병렬로 생성하지만 같은 단계의 토큰을 독립적으로 고르면 생성 단계를 줄일 때 품질이 떨어질 수 있다. JoDD는 기존 모델 위에 작은 결합 분포 모델을 더해 인접 토큰의 선택을 함께 다룬다. 이를 통해 기본 모델을 더 적게 호출하면서도 텍스트 품질을 유지하려 한다.",
+      "evidence": "full_text",
+      "findings": "보류한 FineWeb 문서 1,024개의 이어쓰기 평가에서 네 백본에 적용한 JoDD는 기본 디코딩보다 백본 호출을 절반으로 줄이면서 외부 모델 기준 텍스트 점수를 개선했고 처리량은 1.84~1.91배였다. iLLaDA 8B의 GSM8K에서는 JoDD가 정답률 83.12%, 답변당 4.84초를 기록했고 미세 조정한 기본 디코딩은 83.09%, 5.96초였다.",
+      "first_published": "2026-12-17",
+      "id": "arxiv:2612.29437",
+      "limitations": "처리량 측정은 특정 GPU와 생성 길이·온도의 실험에 기반한다. 학습된 토큰 간 의존성은 주로 인접 위치에 집중됐고, 사람 평가에서는 더 많은 생성 시간을 허용한 기본 디코딩이 선호된 비교도 있었다.",
+      "method": "연구진은 고정된 확산 언어모델에 저랭크 선형 체인 조건부 확률장 헤드를 붙였다. 이 헤드는 가려진 토큰 사이의 관계를 모델링하고 전체 어휘에 대해 정규화와 샘플링을 수행한다. 학습 시 모든 가려진 토큰을 함께 복원하는 목표를 사용해 인접 토큰의 의존성을 학습한다.",
+      "practical_value": "확산 기반 텍스트 생성의 병렬성을 높일 때 호출 횟수만이 아니라 추가 헤드 비용과 실제 생성 품질을 함께 비교할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.29437",
+        "https://arxiv.org/html/2612.29437v1"
+      ],
+      "tags": [
+        "inference",
+        "llm",
+        "performance"
+      ],
+      "title": "Joint Discrete Diffusion",
+      "topics": [
+        "diffusion language models",
+        "joint token sampling",
+        "inference"
+      ],
+      "url": "https://arxiv.org/abs/2612.29437"
+    },
+    {
+      "abstract_summary": "모델의 추론 과정을 바꿨을 때 답이 달라지는지 살펴보는 평가는 그 과정이 실제 답변에 쓰였는지 측정하려 한다. 그러나 원래 과정을 다시 제시해도 답을 재현하지 못하거나 수정이 결론을 바꾸지 않는다면 결과를 해석하기 어렵다. CRISP는 두 조건을 먼저 확인해 유효한 경우의 개입 효과를 따로 보고한다.",
+      "evidence": "full_text",
+      "findings": "오픈 웨이트 모델 15개와 벤치마크 9개의 135개 조합을 답변 예산 128토큰으로 시험했을 때 30개가 답변 재현 조건을 통과하지 못했다. 나머지 105개 중 26개는 개입의 유효성 조건도 통과하지 못했으며, 두 조건을 통과한 79개 조합에 평가 항목 60,060개가 포함됐다.",
+      "first_published": "2026-12-17",
+      "id": "arxiv:2612.29399",
+      "limitations": "답변 재현의 기준값은 관측한 일관성 수치를 살펴본 뒤 정해졌다. 결과는 개입 문장 생성 모델에도 민감하며, 짧은 답변 예산으로 실패한 일부 조합은 더 긴 예산에서 조건을 통과했다.",
+      "method": "연구진은 원래 추론의 의미를 유지하며 문체를 맞춘 대조 문장과 핵심 의미를 바꾼 문장을 생성한다. 모델이 원래 답을 재현하는지와 수정된 과정에서 복원되는 답이 실제로 달라졌는지 각각 검사한다. 이후 통과한 모델·벤치마크 조합에서만 충실도 추정치를 해석한다.",
+      "practical_value": "추론 과정 모니터링이나 모델 비교 전에 재현성과 개입의 유효성을 별도 지표로 점검하는 평가 설계에 활용할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.29399",
+        "https://arxiv.org/html/2612.29399v1"
+      ],
+      "tags": [
+        "evaluation",
+        "llm",
+        "reasoning"
+      ],
+      "title": "CRISP: Validity Criteria for Intervention-Based Chain-of-Thought Faithfulness",
+      "topics": [
+        "chain-of-thought",
+        "evaluation",
+        "measurement validity"
+      ],
+      "url": "https://arxiv.org/abs/2612.29399"
+    },
+    {
+      "abstract_summary": "영상 월드 모델은 영상을 생성하는 여러 단계마다 비용이 큰 모델 계산을 반복한다. 이전 결과를 재사용해 계산을 줄일 수 있지만, 근사 오차가 이후 단계에 누적될 수 있다. DARC는 최근의 정확한 계산에서 다음 출력을 예측하고 관측한 예측 오차에 맞춰 다시 계산할 시점을 조정한다.",
+      "evidence": "full_text",
+      "findings": "연구진은 Jetson AGX Thor에서 네 월드 모델 계열과 일곱 평가 설정을 시험해 정확한 실행 대비 전체 처리 속도 2.4~3.0배와 에너지 사용량 59~70% 감소를 보고했다. 별도의 4단계 SANA-WM 실험에서는 보조 기법 DARC-FS가 60초 장면 10개 기준 전체 속도 1.45배와 모듈 에너지 35.9% 감소를 보였다.",
+      "first_published": "2026-12-17",
+      "id": "arxiv:2612.29444",
+      "limitations": "오차 제어는 경험적으로 보정한 기준이지 최종 영상 오차의 수학적 보장은 아니다. 근사 결과는 정확한 실행과 다를 수 있으며, DARC-FS는 단일 모델 계열·장치와 10개 장면에서만 검증됐고 일부 장면의 재방문 일관성이 낮아졌다.",
+      "method": "DARC는 직전의 정확한 출력과 잠재 상태·시간 단계 정보를 이용해 중간 출력을 예측한다. 새 계산이 이뤄질 때는 직전 예측과 실제 결과의 차이를 측정하고, 누적된 오차 노출이 커지면 정확한 계산을 다시 수행한다. 별도 학습이나 모델 가중치 변경은 필요하지 않다.",
+      "practical_value": "엣지 영상 생성에서 캐시 재사용률뿐 아니라 긴 영상의 일관성, 전체 처리 시간과 실제 에너지 소비를 함께 측정할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.29444",
+        "https://arxiv.org/html/2612.29444v1"
+      ],
+      "tags": [
+        "inference",
+        "multimodal",
+        "performance"
+      ],
+      "title": "Accelerating Video World Models at the Edge via Defect-Adaptive Reanchoring",
+      "topics": [
+        "world models",
+        "edge inference",
+        "adaptive caching"
+      ],
+      "url": "https://arxiv.org/abs/2612.29444"
+    },
+    {
+      "abstract_summary": "영상 제작 에이전트는 원본 화면을 이해하는 것뿐 아니라 편집 도구를 호출하고 최종 결과물까지 만들어야 한다. 기존 평가는 개별 영상 이해나 짧은 클립의 편집에 치우쳐 이 전체 흐름을 비교하기 어렵다. FrontierCutBench는 다양한 편집 과제를 완성된 영상 기준으로 평가한다.",
+      "evidence": "full_text",
+      "findings": "평가한 13개 시스템 중 Manus 2.0이 56.82점, GPT-6.3-astra가 56.79점을 기록했다. 모션 그래픽 복제의 최고 점수는 94.61점인 반면 이벤트 추출의 최고 점수는 37.51점으로, 과제 유형에 따라 성능 차이가 컸다. 상위 두 시스템의 0.03점 차이만으로 우열을 단정하기는 어렵다.",
+      "first_published": "2026-12-17",
+      "id": "arxiv:2612.29424",
+      "limitations": "참조 기반·열린 과제의 일부 평가는 시험 대상이기도 한 Gemini 4 Neon을 심사자로 사용한다. Claude Opus 5.5는 시간 초과를 피하기 위해 다른 일부 모델과 달리 최고가 아닌 high 추론 설정으로 실행됐다. 전체 원본 미디어 접근은 비상업 연구 평가로 제한된다.",
+      "method": "벤치마크는 이벤트 추출, 인터뷰 편집, 모션 그래픽 등 9개 범주의 225개 과제로 구성된다. 정답이 명확한 90개는 프로그램으로 평가하고, 기준 영상이 있는 90개와 열린 창작 과제 45개는 참조 검사 또는 근거 기반 평가를 결합한다. 종합 점수는 과제 수가 아니라 9개 범주 점수의 평균이다.",
+      "practical_value": "영상 에이전트를 도입할 때 생성된 화면의 완성도뿐 아니라 원본에서의 이벤트 추출, 도구 실행과 최종 파일의 유효성을 분리해 평가할 수 있다.",
+      "sources": [
+        "https://arxiv.org/abs/2612.29424",
+        "https://arxiv.org/html/2612.29424v1"
+      ],
+      "tags": [
+        "agent",
+        "evaluation",
+        "multimodal"
+      ],
+      "title": "FrontierCutBench: Benchmarking AI Agents for Professional Video Editing and Creation",
+      "topics": [
+        "video editing",
+        "agent evaluation",
+        "multimodal"
+      ],
+      "url": "https://arxiv.org/abs/2612.29424"
+    }
+  ],
+  "repositories": [
+    {
+      "caution": "1.0 이전 API 호환성 변경 가능 · iOS 실험 단계",
+      "novelty": "new_entry",
+      "rank": 7,
+      "repository": "zed-industries/gpui",
+      "sources": [
+        "https://github.com/trending?since=weekly",
+        "https://github.com/zed-industries/gpui"
+      ],
+      "summary": "Rust 기반 GPU 가속 UI 프레임워크 · 네이티브와 WebAssembly 지원",
+      "tags": [
+        "developer-tools",
+        "open-source"
+      ],
+      "url": "https://github.com/zed-industries/gpui",
+      "use_case": "Rust로 데스크톱 애플리케이션을 만들 때 GPU 렌더링과 화면 상태 관리 방식을 살펴볼 수 있다.",
+      "why_now": "주간 2,593 stars · 선언형 뷰와 명시적 상태 관리"
+    },
+    {
+      "caution": "Windows 10 22H2 이상 및 DirectX 11 필요 · CPU 온도 확인에 커널 센서 필요",
+      "novelty": "new_entry",
+      "rank": 6,
+      "repository": "Ray-lea/Argus",
+      "sources": [
+        "https://github.com/trending?since=weekly",
+        "https://github.com/Ray-lea/Argus"
+      ],
+      "summary": "Rust와 GPUI 기반 Windows 프로세스·하드웨어 모니터",
+      "tags": [
+        "developer-tools",
+        "observability",
+        "open-source"
+      ],
+      "url": "https://github.com/Ray-lea/Argus",
+      "use_case": "Windows에서 과거 자원 사용량과 프로세스의 네트워크 연결을 함께 살펴볼 때 참고할 수 있다.",
+      "why_now": "주간 11,510 stars · 프로세스별 자원 기록과 연결 확인"
+    },
+    {
+      "caution": "일부 아이템·패시브 수식어 미지원",
+      "novelty": "new_entry",
+      "rank": 9,
+      "repository": "PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "sources": [
+        "https://github.com/trending?since=weekly",
+        "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2"
+      ],
+      "summary": "Path of Exile 2 오프라인 캐릭터 빌드 계획 도구",
+      "tags": [
+        "developer-tools",
+        "open-source"
+      ],
+      "url": "https://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2",
+      "use_case": "게임 캐릭터의 장비와 스킬 조합에 따른 예상 능력치를 비교할 수 있다.",
+      "why_now": "주간 293 stars · 장비와 스킬의 공격·방어 수치 계산"
+    }
+  ],
+  "schema_version": 2,
+  "summary": [
+    "Istio가 1.32.2, 1.31.6, 1.30.10에서 멀티클러스터 인증과 Ambient 모드 정책 적용을 포함한 보안 문제를 수정했다. 영향은 배포 방식과 인증 설정에 따라 다르다.",
+    "공개 권고에 따르면 클러스터 간 제어 영역에 접근 가능한 일부 멀티클러스터 환경에서는 다른 클러스터의 비밀정보가 노출될 수 있다. 별도의 Ambient 정책 처리 오류는 특정 빈 선택자나 상속 조건에서 의도한 접근 제한을 적용하지 못한다.",
+    "운영자는 사용 중인 버전과 멀티클러스터·Ambient 설정을 확인하고 해당 계열의 수정 버전과 권고를 검토할 수 있다. 단일 클러스터는 위 멀티클러스터 비밀정보 노출 문제의 영향을 받지 않으며, 각 보안 권고의 조건을 구분해야 한다."
+  ],
+  "teams": {
+    "highlights": [
+      {
+        "section": "papers",
+        "text": "DuplexKV는 음성 대화에서 발화 순서에 중요한 KV 캐시를 보존하는 방법을 연구했습니다.",
+        "url": "https://arxiv.org/abs/2612.29415"
+      },
+      {
+        "section": "github",
+        "text": "Rust 기반 GPU 가속 UI 프레임워크 GPUI가 주간 Trending에 진입했습니다.",
+        "url": "https://github.com/zed-industries/gpui"
+      },
+      {
+        "section": "community",
+        "text": "Cockroach Labs가 CockroachDB와 Pebble의 신규 소스 공개 중단을 발표했습니다.",
+        "url": "https://www.cockroachlabs.com/blog/source-code-protection/"
+      }
+    ],
+    "spotlight": [
+      "Istio 유지보수 릴리스가 멀티클러스터 비밀정보 노출과 Ambient 정책 미적용 등 보안 문제를 수정했습니다. 영향은 클러스터 구성과 인증 설정에 따라 다르므로 각 권고의 조건을 확인해야 합니다."
+    ]
+  }
+}
